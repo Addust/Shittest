@@ -56,7 +56,7 @@
 	det_time = 3 SECONDS
 	throw_range = 6 //shorter than regular nades
 	flash = FALSE
-	desc = "An inactive, ICW-era drone painted in Vigilitas colours, an electroplasma gun folded under it. Given its age, you doubt it will recognise post-war IFF codes..."
+	desc = "An inactive, ICW-era drone painted in Vigilitas Interstellar's colours, an electroplasma gun folded under it. Given its age, you doubt it will recognise post-war IFF codes..."
 	icon_state = "quadrotor_warra"
 	spawner_type = /mob/living/simple_animal/hostile/automated/quadrotor/makosso
 	deliveryamt = 1
