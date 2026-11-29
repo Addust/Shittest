@@ -15,6 +15,10 @@
 	multiplicative_slowdown = 1
 	variable = TRUE
 
+/datum/movespeed_modifier/bow
+	multiplicative_slowdown = 1
+	variable = TRUE
+
 /datum/movespeed_modifier/aiming
 	multiplicative_slowdown = 0
 	variable = TRUE
@@ -27,3 +31,7 @@
 
 /datum/movespeed_modifier/equipping
 	multiplicative_slowdown = 1.5
+
+/datum/movespeed_modifier/storage_open
+	multiplicative_slowdown = 0
+	variable = TRUE
