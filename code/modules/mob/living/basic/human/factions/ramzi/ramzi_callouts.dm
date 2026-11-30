@@ -1202,6 +1202,16 @@
 		),
 	)
 
+/datum/ai_callout_set/human/ramzi/drone //ramzis who throw drones, this just replaces grenade lines
+	lines = list(
+		AI_CALLOUT_GRENADE_OUT = list(
+			"Drone hunting, stay low!",
+			"Drone out!",
+			"Go get 'em!",
+			"Go, boy, go get that rat!"
+		),
+	)
+
 /datum/ai_callout_set/human/ramzi/runt
 	lines = list(
 		AI_CALLOUT_IDLE = list(

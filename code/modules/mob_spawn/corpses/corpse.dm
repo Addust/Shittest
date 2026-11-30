@@ -253,21 +253,20 @@
 	name = "Ramzi Clique Captain"
 	outfit = /datum/outfit/ramzi/officer/captain
 
-/obj/effect/mob_spawn/human/corpse/ramzi/officer/icw
-	name = "Ramzi Clique Veteran"
-	outfit = /datum/outfit/ramzi/officer/icw
-
-/datum/outfit/ramzi/officer/icw
-	name = "Ramzi Clique Veteran Corpse"
-	uniform = /obj/item/clothing/under/syndicate/gorlex
-	head = /obj/item/clothing/head/HoS/syndicate
-	suit = /obj/item/clothing/suit/armor/vest/capcarapace/syndicate
-	glasses = /obj/item/clothing/glasses/hud/security/sunglasses/ramzi
+/obj/effect/mob_spawn/human/corpse/ramzi/officer/coordinator
+	name = "Ramzi Clique Coordinator"
+	outfit = /datum/outfit/ramzi/officer/coordinator
 
 /datum/outfit/ramzi/officer/captain
 	name = "Ramzi Clique Captain"
 	suit = /obj/item/clothing/suit/armor/ramzi/captain
 	head = /obj/item/clothing/head/ramzi/peaked
+	back = /obj/item/storage/backpack/satchel/leather
+
+/datum/outfit/ramzi/officer/coordinator
+	name = "Ramzi Clique Coordinator"
+	suit = /obj/item/clothing/suit/armor/ramzi/captain
+	head = /obj/item/clothing/head/ramzi
 	back = /obj/item/storage/backpack/satchel/leather
 
 /obj/effect/mob_spawn/human/corpse/ramzi/officer/beach

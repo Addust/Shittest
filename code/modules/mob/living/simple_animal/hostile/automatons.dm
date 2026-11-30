@@ -214,6 +214,10 @@
 /mob/living/simple_animal/hostile/automated/agrav/cybersun/waste
 	faction = list(FACTION_HIVEBOT)
 
+/mob/living/simple_animal/hostile/automated/agrav/cybersun/ramzi
+	desc = "An advanced form of loitering munition designed by Cybersun as the ICW came to a close; the Verefasa contains a barely-sentient combat AI for autonomous operations, a gravitic induction drive, and a microfusion heart. This one seems to have been reprogrammed by the Ramzi Clique as a form of affordable outpost defence."
+	faction = list(FACTION_RAMZI)
+
 //bipedal
 
 /mob/living/simple_animal/hostile/automated/bipedal
@@ -247,6 +251,10 @@
 		if(!bonk.anchored)
 			var/atom/throw_target = get_edge_target_turf(bonk, src.dir)
 			bonk.throw_at(throw_target, rand(1,3), 2, src, gentle = TRUE)
+
+/mob/living/simple_animal/hostile/automated/bipedal/ramzi
+	desc = "A lumbering automaton garbed in Coalition colors, with an integrated shotgun attached in place of a left arm, repurposed by Ramzi's Clique. Driven by basic threat detection software, the barrel of its shotgun steadies itself in your direction."
+	faction = list(FACTION_RAMZI)
 
 /mob/living/simple_animal/hostile/automated/bipedal/makosso
 	desc = "A lumbering automaton garbed in Tri-Corp titanium, with an integrated plasma rifle attached in place of a left arm. The simple algorithms driving its servos level the plasma rifle in your direction."
@@ -372,18 +380,18 @@
 	faction = list(FACTION_HIVEBOT)
 
 /mob/living/simple_animal/hostile/automated/walkmine/makosso
-	faction = list("Deathsquad")
+	faction = list(ROLE_DEATHSQUAD)
 	examine_text = span_notice("It has a <span class='boldnotice'>Makosso-Warra</span> logo printed on its outer plating.")
 
 /mob/living/simple_animal/hostile/automated/walkmine/cybersun
-	faction = list("hostile")
+	faction = list(FACTION_HOSTILE)
 	examine_text = span_notice(" It has a <span class='boldnotice'>Cybersun Virtual Solutions</span> logo printed on its outer plating.")
 
 /mob/living/simple_animal/hostile/automated/walkmine/frontiersman
-	faction = list("Frontiersmen")
+	faction = list(FACTION_ANTAG_FRONTIERSMEN)
 
 /mob/living/simple_animal/hostile/automated/walkmine/ramzi
-	faction = list("Ramzi Clique")
+	faction = list(FACTION_RAMZI)
 
 /mob/living/simple_animal/hostile/automated/walkmine/incendiary
 	name = "G-82 Incendiary Walkmine"
@@ -450,9 +458,13 @@
 
 /mob/living/simple_animal/hostile/automated/hopper/coalition
 	name = "Al'sa CQB 'Hopper'"
-	desc = "A specialized drone made by the Al'sa Guild for quick skirmishes at close range, nicknamed 'Hopper' for its way of running. Sought after by both Makosso-Warra and the Coalition during the ICW, many were sold off and produced locally in the frontier. This model is painted in the colors of the Syndicate Coalition"
+	desc = "A specialized drone made by the Al'sa Guild for quick skirmishes at close range, nicknamed 'Hopper' for its way of running. Sought after by both Makosso-Warra and the Coalition during the ICW, many were sold off and produced locally in the frontier. This model is painted in the colors of the Syndicate Coalition."
 	faction = list(FACTION_HOSTILE)
 	icon_state = "hopper_coalition"
+
+/mob/living/simple_animal/hostile/automated/hopper/coalition/ramzi
+	desc = "A specialized drone made by the Al'sa Guild for quick skirmishes at close range, nicknamed 'Hopper' for its way of running. Sought after by both Makosso-Warra and the Coalition during the ICW, many were sold off and produced locally in the frontier. This model is painted in the colors of the Syndicate Coalition, and seems to have found new life under the Ramzi Clique."
+	faction = list(FACTION_RAMZI)
 
 // tripods
 
@@ -619,3 +631,7 @@
 	desc = "A tall, humanoid drone manufactured by the Al'Sa guild. Originally a failed IPC chassis due to its considerable bulk and poor heat management, the Hyena would be revitalized as a drone command unit. Able to do simple coordination with other automatons, it grew a fearsome reputation due to its above average intelligence for a droid. Its integrated plasma cannon whirrs at you."
 	icon_state = "hyena_coalition"
 	faction = list(FACTION_HOSTILE)
+
+/mob/living/simple_animal/hostile/automated/hyena/coalition/ramzi
+	desc = "A tall, humanoid drone manufactured by the Al'Sa guild. Originally a failed IPC chassis due to its considerable bulk and poor heat management, the Hyena would be revitalized as a drone command unit. Able to do simple coordination with other automatons, it grew a fearsome reputation due to its above average intelligence for a droid. Its integrated plasma cannon whirrs at you, guided by circuits repurposed in service to a cell of Ramzi's Clique."
+	faction = list(FACTION_RAMZI)

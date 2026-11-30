@@ -30,6 +30,7 @@
 
 /obj/item/grenade/spawnergrenade/manhacks
 	name = "viscerator delivery grenade"
+	desc = "An armoured metal capsule containing a substantial amount of viscerators, infamously used by the Gorlex Marauders during the ICW to devastating effect in boarding actions. Most existing models are presently in use by the Ramzi Clique, so setting this off might not be a wise idea."
 	spawner_type = /mob/living/basic/viscerator
 	deliveryamt = 10
 
@@ -50,7 +51,7 @@
 	deliveryamt = 10
 
 /obj/item/grenade/spawnergrenade/quadrotor
-	name = "inactive vigilitas drone"
+	name = "inactive malfunctioning Vigilitas 'Hornet' drone"
 	w_class = WEIGHT_CLASS_NORMAL //if these ever become non-ruin-accessible and have faction iff i dont want to see them used to rush shit TOO much. should still fit in faction rigs but theyre limited in capacity and you usually put mags and more useful nades in there
 	det_time = 3 SECONDS
 	throw_range = 6 //shorter than regular nades

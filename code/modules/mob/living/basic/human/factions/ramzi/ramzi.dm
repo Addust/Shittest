@@ -403,6 +403,11 @@
 	projectile_sound = 'sound/weapons/gun/pistol/asp.ogg'
 	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/ensign
 
+/mob/living/basic/human/ramzi/ranged/officer/asp/coordinator
+	name = "Ramzi Clique Adjunct" //these guys specifically are basically inter-cell liaisons that are. Very Rare but good enough at mediating conflicts that the mistress makes sure cells that do important shit have them
+	desc = "A deserter from the Gorlex Marauders turned pirate. They glare down at you, clad in a towering greatcoat which seems to lack the battle-damage or patchwork repairs common of most Clique uniform."
+	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/coordinator
+
 /mob/living/basic/human/ramzi/ranged/officer/smg
 	name = "Ramzi Clique Commander"
 	desc = "A deserter from the Gorlex Marauders turned pirate, clad in well-maintained officer garbs. They cradle a lightweight submachinegun in their hands, sweeping it side-to-side."
@@ -541,6 +546,14 @@
 	l_hand = /obj/item/gun/ballistic/automatic/pistol/ringneck/indie
 	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/engi
 	armor_base = /obj/item/clothing/suit/ramzi
+
+/mob/living/basic/human/ramzi/ranged/engineer/drone_grenadier
+	name = "Ramzi Clique Drone Technician"
+	desc = "A deserter from the Gorlex Marauders turned pirate. They wield a lithe sidearm in tattered gloves, a pair of self-made drones inactive in their belt and ready to send out."
+	l_hand = /obj/item/gun/ballistic/automatic/pistol/ringneck
+	grenade_type = /obj/item/grenade/spawnergrenade/quadrotor/coalition/ramzi
+	grenade_count = 2
+	callout_set =  /datum/ai_callout_set/human/ramzi/drone
 
 /* Space Ranged */
 
