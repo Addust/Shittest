@@ -404,7 +404,7 @@
 	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/ensign
 
 /mob/living/basic/human/ramzi/ranged/officer/opportunist
-	name = "Ramzi Clique Adjunct" //these guys specifically are basically inter-cell liaisons that are. Very Rare but good enough at mediating conflicts that the mistress makes sure cells that do important shit have them
+	name = "Ramzi Clique Taskmaster" //these guys specifically are basically inter-cell liaisons that are. Very Rare but good enough at mediating conflicts that the mistress makes sure cells that do important shit have them
 	desc = "A deserter from the Gorlex Marauders turned pirate. They glare down at you, clad in a towering greatcoat free of the battle-damage common to Clique officers, training a pristine Opportunist lorentz revolver towards you."
 	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/officer/coordinator
 	l_hand = /obj/item/gun/energy/cybersun/lorentz/opportunist
@@ -567,7 +567,7 @@
 	desc = "A deserter from the Gorlex Marauders turned pirate. They cradle an Amend pistol in their tattered gloves, holding the fragile weapon close to themselves."
 	l_hand = /obj/item/gun/ballistic/cs_gauss/rectifier/export //the homing versions will get a unique subtype to actually implement that behaviour because cybersun guns are evil as hell
 	casing_type = null
-	projectile_type = /obj/item/ammo_casing/caseless/gauss/tavsha
+	projectile_type = /obj/projectile/bullet/gauss/tavsha
 	projectile_sound = 'sound/weapons/gun/cybersun/gauss.ogg'
 
 /mob/living/basic/human/ramzi/ranged/cs_gauss/smg
@@ -593,7 +593,7 @@ TODO: PUT THE SHIT THAT ACTUALLY LETS THESE GUYS HOME HERE!!!!
 	name = "Ramzi Clique Troubleshooter"
 	desc = "A deserter from the Gorlex Marauders turned pirate. They clutch an advanced Cybersun homing rifle in their combat gloves, already marking you for its targeting computer."
 	l_hand = /obj/item/gun/ballistic/cs_gauss/vector
-	projectile_type = /obj/item/ammo_casing/caseless/gauss/deusha
+	projectile_type = /obj/projectile/bullet/gauss/deusha
 
 /* Space Ranged */
 

@@ -80,6 +80,13 @@
 	},
 /turf/open/floor/wood/bamboo,
 /area/ruin/jungle/cybersun_depot/checkpoint)
+"bi" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable,
+/obj/structure/salvageable/turret,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
 "bt" = (
 /turf/closed/wall/mineral/plastitanium/nodiagonal,
 /area/ruin/jungle/cybersun_depot/caves/southern)
@@ -232,7 +239,8 @@
 "er" = (
 /obj/machinery/door/poddoor/shutters{
 	id = "jungle_csun_depot_checkpoint_bots";
-	dir = 4
+	dir = 4;
+	close_exception = 1
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
@@ -342,7 +350,8 @@
 /area/ruin/jungle/cybersun_depot/exterior)
 "gP" = (
 /obj/machinery/door/poddoor/shutters{
-	id = "csun_depot_checkpoint_outerdoor"
+	id = "csun_depot_checkpoint_outerdoor";
+	close_exception = 1
 	},
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -738,15 +747,19 @@
 /turf/open/floor/plating/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
 "pi" = (
-/obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/firedoor/border_only{
-	dir = 1
+	close_exception = 1
+	},
+/obj/machinery/door/firedoor/border_only{
+	dir = 1;
+	close_exception = 1
 	},
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
 /obj/machinery/door/airlock/security{
-	name = "Checkpoint"
+	name = "Checkpoint";
+	close_exception = 1
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
@@ -1111,7 +1124,8 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4;
-	id = "jungle_csun_depot_checkpoint_desk"
+	id = "jungle_csun_depot_checkpoint_desk";
+	close_exception = 1
 	},
 /obj/structure/hazard/floor/burglar_alarm{
 	id = "csun_depot_alarms";
@@ -1121,10 +1135,12 @@
 	pixel_y = -20
 	},
 /obj/machinery/door/firedoor/border_only{
-	dir = 4
+	dir = 4;
+	close_exception = 1
 	},
 /obj/machinery/door/firedoor/border_only{
-	dir = 8
+	dir = 8;
+	close_exception = 1
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
@@ -1236,7 +1252,8 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4;
-	id = "jungle_csun_depot_checkpoint_desk"
+	id = "jungle_csun_depot_checkpoint_desk";
+	close_exception = 1
 	},
 /obj/structure/hazard/floor/burglar_alarm{
 	id = "csun_depot_alarms";
@@ -1246,10 +1263,12 @@
 	pixel_y = 20
 	},
 /obj/machinery/door/firedoor/border_only{
-	dir = 4
+	dir = 4;
+	close_exception = 1
 	},
 /obj/machinery/door/firedoor/border_only{
-	dir = 8
+	dir = 8;
+	close_exception = 1
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
@@ -2235,7 +2254,8 @@
 /area/ruin/jungle/cybersun_depot/caves/southern)
 "XX" = (
 /obj/machinery/door/poddoor/shutters{
-	id = "csun_depot_checkpoint_innerdoor"
+	id = "csun_depot_checkpoint_innerdoor";
+	close_exception = 1
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
@@ -2251,13 +2271,15 @@
 /area/ruin/jungle/cybersun_depot/checkpoint)
 "YB" = (
 /obj/machinery/door/poddoor/shutters{
-	id = "csun_depot_checkpoint_outerdoor"
+	id = "csun_depot_checkpoint_outerdoor";
+	close_exception = 1
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
 "YF" = (
 /obj/machinery/door/poddoor/shutters{
-	id = "csun_depot_checkpoint_innerdoor"
+	id = "csun_depot_checkpoint_innerdoor";
+	close_exception = 1
 	},
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -3836,7 +3858,7 @@ Vx
 Ht
 wd
 eC
-xQ
+bi
 hs
 cJ
 eJ
@@ -6146,7 +6168,7 @@ Vx
 TQ
 wd
 eC
-xQ
+bi
 hs
 Po
 eJ
