@@ -268,6 +268,7 @@
 	suit = /obj/item/clothing/suit/armor/ramzi/captain
 	head = /obj/item/clothing/head/ramzi
 	back = /obj/item/storage/backpack/satchel/leather
+	glasses = /obj/item/clothing/glasses/sunglasses
 
 /obj/effect/mob_spawn/human/corpse/ramzi/officer/beach
 	name = "Ramzi Clique Quartermaster"
@@ -285,7 +286,7 @@
 	mob_species = /datum/species/human
 
 /datum/outfit/ramzi/stormtrooper
-	name = "Ramzi Clique Trooper Corpse"
+	name = "Ramzi Clique Stormtrooper Corpse"
 	uniform = /obj/item/clothing/under/syndicate/ramzi/officer
 	suit = /obj/item/clothing/suit/space/hardsuit/syndi/ramzi/elite
 	head = /obj/item/clothing/head/helmet/space/hardsuit/syndi/ramzi/elite

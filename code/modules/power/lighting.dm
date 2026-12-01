@@ -334,6 +334,18 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/machinery/light/small/built, 28)
 	status = LIGHT_EMPTY
 	update(0)
 
+//moved from cityprops.dm to make use of status defines
+/obj/machinery/light/street
+	name = "street light"
+	icon = 'icons/obj/city/city_props_32x64.dmi'
+	base_state = "streetlight"
+	icon_state = "streetlight"
+	layer = SIGN_LAYER
+	no_emergency = TRUE
+
+/obj/machinery/light/street/broken
+	status = LIGHT_BROKEN
+	icon_state = "streetlight-broken"
 
 
 // create a new lighting fixture

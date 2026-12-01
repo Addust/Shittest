@@ -117,3 +117,8 @@ Name = "Starchaser Delivery Shuttle"
 Size = "7x6"
 Purpose = "A compact shuttle fitted with seating for guests and telecommunications for away mission crew. Utilized by the Sunskipper-class Culinary Vessel."
 File Path = "_maps\shuttles\subshuttles\independent_starchaser"
+
+name = "Leech Boarding Cutter"
+Size = "12x8"
+Purpose = "A ninble shuttle developed by the Gorlex Marauders during the ICW to provide rapid boarding capabilities against Makosso-Warra ships. The years have been rather unkind to this class, and they now mostly serve as transport shuttles for planet-based Ramzi Clique cells, though the occasional boarding action involving one is not unheard of in the modern day."
+File Path = "_maps\shuttles\subshuttles\independent_leech.dmm"

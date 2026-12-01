@@ -62,17 +62,17 @@
 	deliveryamt = 1
 
 /obj/item/grenade/spawnergrenade/quadrotor/coalition
-	name = "inactive malfunctioning Y-09-CS comabt drone"
+	name = "inactive malfunctioning Y-09-CS combat drone"
 	desc = "An inactive, ICW-era combat drone painted in Coalition colours. Given its age, you doubt it will recognise modern IFF codes..."
 	icon_state = "quadrotor_coalition"
 	spawner_type = /mob/living/simple_animal/hostile/automated/quadrotor/cybersun
 
 /obj/item/grenade/spawnergrenade/quadrotor/coalition/cybersun
-	name = "inactive Y-09-CS comabt drone"
+	name = "inactive Y-09-CS combat drone"
 	desc = "An inactive, ICW-era combat drone painted in Coalition colours. This one seems to be in good condition, and Cybersun markings on the back point you to whose IFF it will accept."
 	spawner_type = /mob/living/simple_animal/hostile/automated/quadrotor/cybersun/friendly
 
 /obj/item/grenade/spawnergrenade/quadrotor/coalition/ramzi
-	name = "inactive Y-10-RC comabt drone"
+	name = "inactive Y-10-RC combat drone"
 	desc = "An inactive, post-ICW combat drone painted in Coalition colours. Ramzi Clique markings and the underslung receiver of a Cottonmouth pistol point you to how it will act if turned on, though it seems stable at the moment."
 	spawner_type = /mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi

@@ -165,6 +165,9 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 	lighting_colour_bulb = "#7794c9"
 	lighting_brightness_tube = 6
 
+/area/ship/bridge/lightson //for ruin subshuttles
+	lightswitch = TRUE
+
 /// Crew Quarters ///
 /area/ship/crew
 	name = "Crew Quarters"

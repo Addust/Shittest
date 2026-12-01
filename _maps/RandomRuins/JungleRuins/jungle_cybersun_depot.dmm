@@ -1,0 +1,7694 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ak" = (
+/obj/structure/flora/tree/jungle/small,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"al" = (
+/obj/effect/turf_decal/siding/black{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/reinforced,
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"an" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-6"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"ap" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "jungle_csun_depot_eastgate"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"ar" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/structure/hazard/floor/burglar_alarm{
+	id = "csun_depot_alarms";
+	hazard_faction = list("Ramzi Clique");
+	door_id = "csun_depot_exteriorbots"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"aF" = (
+/obj/structure/flora/tree/jungle/small,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"aN" = (
+/obj/machinery/button/door{
+	id = "csun_depot_checkpoint_outerdoor";
+	name = "Outer Door";
+	pixel_y = -21;
+	dir = 1;
+	pixel_x = -5
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/reinforced,
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"aO" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"aP" = (
+/turf/closed/mineral/random/jungle,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"bh" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 6
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/sign/poster/ripped{
+	pixel_x = 32
+	},
+/turf/open/floor/wood/bamboo,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"bt" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"bE" = (
+/obj/structure/flora/junglebush/c,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"bG" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"bI" = (
+/obj/structure/fluff/vehicle/truck{
+	on = 0
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"bP" = (
+/obj/structure/cable/yellow{
+	icon_state = "4-10"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"bT" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/machinery/button/door{
+	id = "csun_depot_checkpoint_outerdoor";
+	name = "Outer Door Buzzer";
+	pixel_y = 23;
+	pixel_x = -10
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"bU" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"cr" = (
+/obj/effect/turf_decal/corner/transparent/syndiered{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black/corner{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"cE" = (
+/obj/structure/platform/ship_three{
+	dir = 1
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"cJ" = (
+/obj/structure/platform/ship_three{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"cK" = (
+/obj/effect/turf_decal/siding/wood/bamboo,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/wood/bamboo,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"cU" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"cX" = (
+/obj/effect/turf_decal/stairs{
+	dir = 1;
+	color = "#575757"
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"dd" = (
+/obj/effect/turf_decal/siding/black{
+	dir = 10
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/filingcabinet/double{
+	pixel_x = 2;
+	pixel_y = 23;
+	density = 0
+	},
+/obj/machinery/power/apc/auto_name/directional/east,
+/obj/machinery/light_switch{
+	dir = 8;
+	pixel_x = 20;
+	pixel_y = -9
+	},
+/obj/structure/cable{
+	icon_state = "0-8"
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"dr" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/structure/flora/ausbushes/lavendergrass,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"du" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"dy" = (
+/obj/structure/flora/tree/jungle,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"dW" = (
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/hopper/coalition/ramzi,
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/armory)
+"eh" = (
+/obj/structure/fluff/vehicle/crane{
+	dir = 8
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"el" = (
+/obj/effect/turf_decal/stairs{
+	dir = 1;
+	color = "#575757"
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"er" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "jungle_csun_depot_checkpoint_bots";
+	dir = 4
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"eC" = (
+/obj/effect/turf_decal/stairs{
+	dir = 10;
+	color = "#575757"
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"eD" = (
+/obj/structure/catwalk/over/plated_catwalk,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"eJ" = (
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"eV" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/warning{
+	dir = 8
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"fa" = (
+/obj/structure/flora/junglebush,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"fx" = (
+/obj/machinery/light/directional/south,
+/turf/open/floor/concrete/slab_1,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"fC" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"fF" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"fH" = (
+/mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi{
+	search_alarms = 1
+	},
+/turf/open/floor/concrete/pavement/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"fJ" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"fR" = (
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"fV" = (
+/obj/item/cigbutt{
+	pixel_x = 8;
+	pixel_y = 15
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"ga" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"gf" = (
+/obj/machinery/atmospherics/components/unary/portables_connector/visible{
+	dir = 1
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"gi" = (
+/obj/structure/flora/ash/garden,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"gJ" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"gP" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "csun_depot_checkpoint_outerdoor"
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"gR" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"hg" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"hm" = (
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"hq" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/machinery/light/small/directional/south,
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"hs" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black{
+	dir = 1
+	},
+/obj/effect/turf_decal/corner/transparent/syndiered/half,
+/obj/effect/turf_decal/siding/black,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"hG" = (
+/obj/structure/platform/ship_three{
+	dir = 1
+	},
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"hJ" = (
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/structure/cable{
+	icon_state = "0-8"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"hM" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/number/left_zero,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"ia" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"iu" = (
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"iz" = (
+/obj/structure/crate_shelf,
+/obj/structure/closet/crate/medical,
+/obj/item/storage/firstaid/regular,
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"iG" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 5
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"iW" = (
+/obj/structure/sign/warning/nosmoking/burnt{
+	pixel_y = 34
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"jd" = (
+/obj/machinery/light/small/directional/west,
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"jl" = (
+/obj/machinery/button/door{
+	id = "csun_depot_checkpoint_innerdoor";
+	name = "Inner Door";
+	pixel_y = 23;
+	pixel_x = -6
+	},
+/obj/machinery/button/door{
+	id = "jungle_csun_depot_checkpoint_desk";
+	name = "Desk Shutters";
+	pixel_y = -9;
+	dir = 4;
+	pixel_x = -22
+	},
+/obj/machinery/button/door/hazard{
+	dir = 4;
+	name = "Security Bots";
+	id = "jungle_csun_depot_checkpoint_bots";
+	pixel_x = -21;
+	pixel_y = 3
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 6
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/reinforced,
+/obj/machinery/firealarm/directional/north{
+	pixel_x = 7;
+	pixel_y = 32
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"jo" = (
+/obj/structure/table/rolling{
+	desc = "A standard table with wheels bolted to it, allowing it to move freely. Truly, a work of unrivalled genius."
+	},
+/obj/item/clipboard{
+	pixel_x = -9;
+	pixel_y = 3
+	},
+/obj/item/pen{
+	pixel_x = -8;
+	pixel_y = 4
+	},
+/obj/item/paper_bin/bundlenatural{
+	pixel_x = 6;
+	pixel_y = 7
+	},
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"jv" = (
+/obj/structure/platform/ship_three{
+	dir = 6
+	},
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"jD" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 12;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"jL" = (
+/obj/structure/platform/ship_three{
+	dir = 10
+	},
+/turf/template_noop,
+/area/template_noop)
+"jQ" = (
+/obj/structure/spacevine,
+/obj/structure/flora/tree/jungle/small,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"kl" = (
+/obj/effect/turf_decal/corner/transparent/syndiered{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black/corner{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"kE" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/structure/hazard/floor/burglar_alarm{
+	id = "csun_depot_alarms";
+	hazard_faction = list("Ramzi Clique");
+	door_id = "csun_depot_exteriorbots"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"kT" = (
+/obj/structure/catwalk/over/plated_catwalk,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"kW" = (
+/mob/living/basic/human/ramzi/ranged/cottonmouth{
+	wander = 0
+	},
+/obj/structure/chair/plastic,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"lj" = (
+/obj/structure/cable/yellow{
+	icon_state = "4-8"
+	},
+/obj/machinery/door/airlock/hatch{
+	dir = 4
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"lJ" = (
+/obj/machinery/light/street{
+	pixel_x = 0;
+	pixel_y = 24
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"lW" = (
+/obj/structure/flora/grass/jungle/b,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"mh" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/armory)
+"mj" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"ml" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"mm" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"mr" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"mE" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/pavement/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"mS" = (
+/turf/closed/mineral/random/jungle,
+/area/ruin/jungle/cybersun_depot/command)
+"mU" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half,
+/obj/effect/turf_decal/siding/black,
+/obj/effect/turf_decal/stairs{
+	dir = 10;
+	color = "#575757"
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"ne" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"nt" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-8"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"nu" = (
+/obj/structure/platform/ship_three{
+	dir = 9
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"nE" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"nK" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/poddoor/shutters/preopen{
+	id = "jungle_csun_depot_westgate"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"nW" = (
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"ob" = (
+/obj/structure/flora/grass/jungle,
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"oe" = (
+/obj/structure/cable/yellow{
+	icon_state = "0-5"
+	},
+/obj/machinery/porta_turret/ruin/ramzi/light{
+	dir = 2;
+	power_flags = 2
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"oi" = (
+/obj/structure/cable/yellow{
+	icon_state = "2-4"
+	},
+/turf/open/floor/concrete/slab_1,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"op" = (
+/obj/structure/flora/rock,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"ov" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"oM" = (
+/obj/structure/cable/yellow{
+	icon_state = "0-6"
+	},
+/obj/machinery/power/floodlight{
+	anchored = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"oP" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"oT" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"pi" = (
+/obj/machinery/door/firedoor/border_only,
+/obj/machinery/door/firedoor/border_only{
+	dir = 1
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/security{
+	name = "Checkpoint"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"pl" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"pm" = (
+/obj/structure/cable/yellow{
+	icon_state = "5-8"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"pn" = (
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"ps" = (
+/obj/effect/turf_decal/siding/black{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/reinforced,
+/obj/item/folder/syndicate{
+	pixel_x = -7;
+	pixel_y = 5
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"pD" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 10
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"pZ" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/warning{
+	dir = 4
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"qr" = (
+/mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi{
+	search_alarms = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/pavement/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"qs" = (
+/turf/open/floor/concrete/pavement/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"qF" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/stairs{
+	dir = 4;
+	color = "#575757"
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"rb" = (
+/obj/structure/spacevine,
+/obj/structure/platform/ship_three{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"rn" = (
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"ro" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"rL" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"rP" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/machinery/button/door{
+	dir = 1;
+	name = "Shutter Controls";
+	id = "jungle_csun_depot_outermost";
+	pixel_y = -22;
+	pixel_x = -6
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"rU" = (
+/obj/effect/turf_decal/road/stop,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"se" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/three_quarters,
+/obj/effect/turf_decal/siding/black{
+	dir = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"sg" = (
+/obj/effect/turf_decal/road/stripes,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"sj" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"st" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"sw" = (
+/obj/machinery/button/door{
+	id = "jungle_csun_depot_eastgate";
+	name = "Gate Controls";
+	pixel_y = -23;
+	dir = 1;
+	pixel_x = 0
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"sz" = (
+/obj/structure/flora/grass/jungle/b,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"sG" = (
+/obj/structure/closet/crate/freezer,
+/obj/item/storage/cans/sixbeer,
+/obj/item/storage/cans/sixbeer,
+/obj/item/storage/cans/sixbeer,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"sI" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/poddoor/shutters{
+	id = "jungle_csun_depot_eastgate"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"sK" = (
+/turf/template_noop,
+/area/template_noop)
+"sL" = (
+/obj/structure/cable/yellow{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"sW" = (
+/obj/structure/spacevine,
+/obj/structure/platform/ship_three{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"sZ" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"tf" = (
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"tA" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"ua" = (
+/obj/structure/spacevine,
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"uj" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/poddoor/shutters/preopen{
+	id = "jungle_csun_depot_outermost"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"un" = (
+/obj/structure/flora/tree/jungle,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"uz" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"uB" = (
+/obj/structure/platform/ship_three{
+	dir = 10
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"uI" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/machinery/button/door{
+	id = "jungle_csun_depot_westgate";
+	name = "Gate Controls";
+	pixel_y = 23
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"vl" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"vw" = (
+/obj/effect/turf_decal/road/stripes{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"vy" = (
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"vD" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/corner/transparent/syndiered/three_quarters,
+/obj/effect/turf_decal/siding/black{
+	dir = 6
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"vR" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"vZ" = (
+/obj/structure/flora/rock/pile,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"wd" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"wl" = (
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"wp" = (
+/obj/effect/turf_decal/number/right_two,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"wq" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"wM" = (
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"wR" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"wY" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"xj" = (
+/obj/effect/turf_decal/corner/transparent/syndiered{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/black/corner{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"xq" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/number/right_one,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"xA" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"xP" = (
+/obj/structure/table/reinforced,
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 4;
+	id = "jungle_csun_depot_checkpoint_desk"
+	},
+/obj/structure/hazard/floor/burglar_alarm{
+	id = "csun_depot_alarms";
+	hazard_faction = list("Ramzi Clique");
+	door_id = "jungle_csun_depot_checkpoint_bots";
+	pixel_x = 0;
+	pixel_y = -20
+	},
+/obj/machinery/door/firedoor/border_only{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/border_only{
+	dir = 8
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"xQ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/porta_turret/ruin/cybersun/seeker{
+	faction = list("Ramzi Clique","turret");
+	integrity_failure = 0.6;
+	desc = "A target-locking gauss seeker cannon mounted on rapid magnetized swivels. Capable of high-grade lethality. The years have not been kind to it.";
+	id = "jungle_csun_depot_turrets";
+	power_flags = 2;
+	burst_delay = 2;
+	scan_range = 7
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"xX" = (
+/obj/structure/flora/tree/jungle/small,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"xZ" = (
+/obj/effect/turf_decal/siding/wood/corner/bamboo{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/wood/corner/bamboo{
+	dir = 4
+	},
+/turf/open/floor/wood/bamboo,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"ya" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"yb" = (
+/obj/structure/spacevine,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"yh" = (
+/obj/structure/spacevine,
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"ys" = (
+/obj/machinery/door/poddoor/shutters/preopen{
+	id = "jungle_csun_depot_westgate"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"yK" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"yP" = (
+/turf/closed/mineral/random/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"yS" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"zx" = (
+/obj/structure/flora/junglebush/b,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"zN" = (
+/obj/effect/turf_decal/stairs{
+	dir = 2;
+	color = "#575757"
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"zQ" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"An" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Aq" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"AD" = (
+/obj/structure/flora/junglebush/b,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"AG" = (
+/obj/structure/table/reinforced,
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 4;
+	id = "jungle_csun_depot_checkpoint_desk"
+	},
+/obj/structure/hazard/floor/burglar_alarm{
+	id = "csun_depot_alarms";
+	hazard_faction = list("Ramzi Clique");
+	door_id = "jungle_csun_depot_checkpoint_bots";
+	pixel_x = 0;
+	pixel_y = 20
+	},
+/obj/machinery/door/firedoor/border_only{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/border_only{
+	dir = 8
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"AI" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"AM" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"AO" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "csun_depot_exteriorbots"
+	},
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"AP" = (
+/obj/structure/cable/yellow{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"AS" = (
+/obj/structure/closet/crate/engineering,
+/obj/item/rack_parts/shelf,
+/obj/item/rack_parts/shelf,
+/obj/item/stack/sheet/metal/twenty,
+/obj/item/reagent_containers/glass/concrete_bag,
+/obj/item/reagent_containers/glass/concrete_bag,
+/obj/item/reagent_containers/glass/concrete_bag,
+/obj/item/reagent_containers/glass/concrete_bag,
+/obj/item/reagent_containers/glass/chem_jug/hexacrete,
+/obj/item/reagent_containers/glass/chem_jug/hexacrete,
+/obj/effect/mapping_helpers/crate_shelve,
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"Bf" = (
+/obj/structure/crate_shelf,
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"Bi" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "csun_depot_ramzi_shed";
+	dir = 4
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"Bo" = (
+/obj/structure/cable{
+	icon_state = "2-4"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Br" = (
+/obj/structure/flora/tree/tall,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"BJ" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 9
+	},
+/obj/structure/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/wood/bamboo{
+	icon_state = "wood-broken4"
+	},
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"BN" = (
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"BS" = (
+/obj/structure/crate_shelf,
+/obj/structure/closet/crate/rations,
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"Ci" = (
+/turf/open/floor/plating/asteroid/dirt/grass/jungle/yellow,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Cj" = (
+/obj/machinery/door/poddoor/shutters/preopen{
+	id = "jungle_csun_depot_outermost"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Cn" = (
+/obj/structure/table,
+/obj/item/storage/fancy/cigarettes/cigpack_syndicate{
+	pixel_x = 3;
+	pixel_y = 8
+	},
+/obj/item/lighter{
+	pixel_x = 9;
+	pixel_y = -1
+	},
+/obj/item/reagent_containers/food/drinks/beer{
+	pixel_x = -9;
+	pixel_y = 7
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Cq" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"CP" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 10
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"CR" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"CZ" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/obj/structure/cable{
+	icon_state = "2-4"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Du" = (
+/obj/effect/turf_decal/road/stripes{
+	dir = 1
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"DE" = (
+/obj/effect/turf_decal/corner/transparent/syndiered,
+/obj/effect/turf_decal/siding/black/corner,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"DN" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"DQ" = (
+/obj/structure/barricade/sandbags,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"DW" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Eg" = (
+/obj/structure/spacevine,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"EA" = (
+/obj/machinery/light/street/broken{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"EE" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/obj/machinery/light/small/directional/south,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"EW" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"EX" = (
+/turf/open/floor/concrete/slab_1,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"FJ" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/turf_decal/stairs{
+	dir = 2;
+	color = "#575757"
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"FP" = (
+/obj/structure/platform/ship_three{
+	dir = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"FQ" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"FT" = (
+/obj/structure/chair/plastic{
+	dir = 4
+	},
+/mob/living/basic/human/ramzi/ranged/smg{
+	dir = 4;
+	wander = 0
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Gq" = (
+/obj/structure/flora/junglebush,
+/obj/structure/spacevine,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"GL" = (
+/obj/machinery/button/door{
+	id = "jungle_csun_depot_westgate";
+	name = "Gate Controls";
+	pixel_y = -23;
+	dir = 1;
+	pixel_x = 0
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"GT" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"GW" = (
+/obj/structure/flora/ash/garden,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Hb" = (
+/obj/structure/fluff/vehicle/crawler/crawler_fuel{
+	dir = 4;
+	on = 0
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Hc" = (
+/obj/effect/landmark/subship{
+	subship_template = /datum/map_template/shuttle/subshuttles/leech
+	},
+/turf/open/floor/concrete/pavement/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Hf" = (
+/obj/structure/cable/yellow{
+	icon_state = "4-10"
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Hh" = (
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"Hn" = (
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Hs" = (
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Ht" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/obj/structure/cable{
+	icon_state = "2-4"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"HB" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/armory)
+"HF" = (
+/obj/structure/flora/grass/jungle,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"HM" = (
+/turf/closed/mineral/random/jungle,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"HR" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/obj/structure/cable{
+	icon_state = "1-8"
+	},
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "2-4"
+	},
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"IA" = (
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"IL" = (
+/obj/structure/crate_shelf,
+/obj/structure/closet/crate/freezer,
+/obj/item/storage/cans/sixbeer,
+/obj/item/storage/cans/sixbeer,
+/obj/item/storage/cans/sixbeer,
+/obj/item/storage/cans/sixbeer,
+/obj/item/storage/cans/sixbeer,
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"IP" = (
+/obj/structure/spacevine,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"IU" = (
+/obj/machinery/light/street/broken{
+	dir = 8;
+	pixel_x = 12;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Jk" = (
+/obj/structure/flora/driftwood,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Jv" = (
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi{
+	search_alarms = 1
+	},
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Jz" = (
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/armory)
+"JB" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"JU" = (
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Kf" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"KG" = (
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"KR" = (
+/obj/item/cigbutt{
+	pixel_x = -12;
+	pixel_y = 8
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"KT" = (
+/obj/machinery/light/street/broken{
+	dir = 8;
+	pixel_x = 12;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Lc" = (
+/obj/structure/flora/tree/jungle,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Le" = (
+/obj/machinery/light/street/broken{
+	dir = 8;
+	pixel_x = 12;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Lm" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 10
+	},
+/turf/open/floor/wood/bamboo{
+	icon_state = "wood-broken6"
+	},
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Ln" = (
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Lx" = (
+/obj/structure/catwalk/over/plated_catwalk/open,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/cable/yellow{
+	icon_state = "1-8"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Ly" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/obj/machinery/holosign{
+	pixel_x = 0;
+	pixel_y = 31
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"LF" = (
+/obj/structure/girder,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"LH" = (
+/obj/structure/flora/junglebush/c,
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"LS" = (
+/obj/structure/platform/ship_three/corner,
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"LY" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/warning{
+	dir = 4
+	},
+/obj/machinery/light/broken/directional/west,
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Ml" = (
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/agrav/cybersun/ramzi{
+	search_alarms = 1
+	},
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Mm" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 5
+	},
+/obj/machinery/light/small/directional/east,
+/turf/open/floor/wood/bamboo,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Mp" = (
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/water/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"MC" = (
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/rover/coalition/ramzi,
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/armory)
+"ME" = (
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi,
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"MK" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Nq" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"NB" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 8
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"NE" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"NG" = (
+/obj/machinery/door/airlock/maintenance_hatch,
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"Oh" = (
+/obj/machinery/light/street/broken{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Oj" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Ot" = (
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Ou" = (
+/obj/structure/closet/crate/rations,
+/obj/effect/mapping_helpers/crate_shelve,
+/turf/open/floor/concrete/slab_1,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"Ox" = (
+/obj/structure/cable/yellow{
+	icon_state = "2-9"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"OF" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 1
+	},
+/obj/effect/turf_decal/stairs{
+	color = "#474747";
+	dir = 6
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"OQ" = (
+/obj/structure/flora/junglebush/large,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"OY" = (
+/obj/structure/cable/yellow,
+/obj/machinery/power/apc/auto_name/directional/east,
+/turf/open/floor/concrete/slab_1,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"OZ" = (
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/command)
+"Pi" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/obj/machinery/light/small/directional/south,
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Pl" = (
+/obj/structure/flora/grass/jungle/b,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Po" = (
+/obj/structure/platform/ship_three{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Pp" = (
+/turf/closed/wall/concrete/reinforced,
+/area/ruin/jungle/cybersun_depot/exterior)
+"PV" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Qp" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Qs" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"QE" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"QR" = (
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"Re" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/stairs{
+	dir = 8;
+	color = "#575757"
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Ri" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"RA" = (
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"RK" = (
+/obj/machinery/button/door{
+	id = "csun_depot_ramzi_shed";
+	dir = 4;
+	pixel_x = -23;
+	pixel_y = 9
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"RN" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"RQ" = (
+/obj/machinery/light/street{
+	dir = 4;
+	pixel_x = -14;
+	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Sa" = (
+/obj/structure/platform/ship_three,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Ss" = (
+/obj/structure/platform/ship_three,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"St" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"SE" = (
+/turf/closed/wall/concrete/reinforced,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"SH" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/warning{
+	dir = 8
+	},
+/obj/machinery/light/directional/east,
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"SK" = (
+/obj/effect/turf_decal/road/stripes,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/concrete/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"SW" = (
+/obj/structure/flora/tree/tall,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Tj" = (
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 4
+	},
+/obj/machinery/pipedispenser,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"To" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/siding/black/corner,
+/obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 9
+	},
+/turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Tr" = (
+/obj/machinery/button/door{
+	id = "csun_depot_exteriorbots";
+	name = "Emergency Override";
+	pixel_y = 23
+	},
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/rover/coalition/dmr/ramzi,
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Ts" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Tv" = (
+/obj/effect/turf_decal/rechargefloor,
+/obj/machinery/button/door{
+	id = "jungle_csun_depot_checkpoint_bots";
+	name = "Emergency Override";
+	pixel_y = 23
+	},
+/mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi{
+	search_alarms = 1
+	},
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Ty" = (
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"TA" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/obj/structure/flora/rock/pile,
+/turf/open/water/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"TD" = (
+/obj/effect/turf_decal/corner/transparent/syndiered/half{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/black{
+	dir = 8
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"TI" = (
+/obj/machinery/light/directional/west,
+/turf/open/floor/concrete/slab_1,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"TN" = (
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"TQ" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-8"
+	},
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Ud" = (
+/obj/structure/hazard/floor/burglar_alarm{
+	id = "csun_depot_alarms";
+	hazard_faction = list("Ramzi Clique");
+	door_id = "jungle_csun_depot_checkpoint_bots";
+	pixel_x = 0
+	},
+/obj/effect/turf_decal/siding/wood/end/bamboo{
+	dir = 1
+	},
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/turf/open/floor/wood/bamboo{
+	icon_state = "wood-broken7"
+	},
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Ug" = (
+/obj/structure/spacevine,
+/obj/structure/flora/tree/jungle/small,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Uj" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/obj/structure/platform/ship_three/corner,
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Ut" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "2-4"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Uw" = (
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"UN" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"UW" = (
+/obj/structure/barricade/sandbags,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Ve" = (
+/obj/machinery/button/door{
+	id = "jungle_csun_depot_eastgate";
+	name = "Gate Controls";
+	pixel_y = 23
+	},
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"Vh" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Vx" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"VQ" = (
+/obj/structure/platform/ship_three,
+/turf/template_noop,
+/area/template_noop)
+"VR" = (
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+"Wj" = (
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/armory)
+"Wn" = (
+/obj/machinery/light/street{
+	dir = 8;
+	pixel_x = 12;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"WC" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/cable{
+	icon_state = "1-8"
+	},
+/obj/structure/cable{
+	icon_state = "2-4"
+	},
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"WK" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/caves/central)
+"WX" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/catwalk/over/plated_catwalk/dark/open,
+/obj/structure/cable/yellow{
+	icon_state = "1-8"
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Xb" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Xd" = (
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"Xw" = (
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"XH" = (
+/obj/structure/barricade/concrete,
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"XX" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "csun_depot_checkpoint_innerdoor"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Yq" = (
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"Yy" = (
+/obj/effect/turf_decal/rechargefloor,
+/mob/living/simple_animal/hostile/automated/rover/coalition/ramzi{
+	search_alarms = 1
+	},
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"YB" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "csun_depot_checkpoint_outerdoor"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"YF" = (
+/obj/machinery/door/poddoor/shutters{
+	id = "csun_depot_checkpoint_innerdoor"
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/checkpoint)
+"Ze" = (
+/obj/structure/platform/ship_three{
+	dir = 4
+	},
+/turf/open/water/jungle,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Zj" = (
+/obj/structure/flora/grass/jungle,
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/overmap_encounter/planetoid/jungle/explored)
+"Zn" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/plating/asteroid/dirt/grass/jungle,
+/area/ruin/jungle/cybersun_depot/exterior)
+"ZC" = (
+/obj/structure/platform/ship_three/corner{
+	dir = 4
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/rust/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
+"ZX" = (
+/obj/machinery/light/street{
+	pixel_x = 0;
+	pixel_y = 24
+	},
+/turf/open/floor/plasteel/tech,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"ZZ" = (
+/mob/living/basic/human/ramzi/ranged/runt/flapcap{
+	dir = 8
+	},
+/turf/open/floor/concrete/tiles,
+/area/ruin/jungle/cybersun_depot/supply_shed)
+
+(1,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(2,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(3,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+Hs
+Hs
+Hs
+Hs
+eJ
+eJ
+eJ
+eJ
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(4,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+Hs
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+Hs
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(5,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+Hs
+eJ
+eJ
+eJ
+eJ
+eJ
+Hs
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+Hs
+sK
+sK
+sK
+sK
+sK
+"}
+(6,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+Hs
+Hs
+Hs
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+Hs
+sK
+sK
+sK
+sK
+"}
+(7,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+Hs
+Hs
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+ak
+eJ
+Hs
+Hs
+Hs
+sK
+sK
+sK
+"}
+(8,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+SE
+SE
+LF
+LF
+SE
+SE
+LF
+LF
+SE
+SE
+yP
+yP
+yP
+sK
+sK
+sK
+eJ
+eJ
+eJ
+xX
+tf
+BN
+BN
+BN
+BN
+tf
+BN
+BN
+BN
+BN
+BN
+tf
+tf
+tf
+tf
+tf
+eJ
+Hs
+Hs
+sK
+sK
+sK
+"}
+(9,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+yP
+yP
+yP
+yP
+LF
+VR
+KG
+EX
+Ou
+TI
+EX
+EX
+EX
+SE
+yP
+yP
+yP
+yP
+sK
+sK
+eJ
+Hs
+Hs
+tf
+BN
+BN
+mE
+BN
+BN
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tf
+eJ
+Hs
+Hs
+Hs
+sK
+sK
+"}
+(10,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+VR
+VR
+nW
+nW
+IL
+BS
+nW
+Bf
+EX
+SE
+yP
+yP
+yP
+yP
+sK
+sK
+eJ
+eJ
+Hs
+BN
+BN
+mE
+mE
+mE
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+eJ
+Hs
+Hs
+aF
+sK
+sK
+"}
+(11,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+VR
+KG
+nW
+nW
+nW
+AS
+nW
+iz
+EX
+SE
+yP
+yP
+yP
+yP
+yP
+Hs
+eJ
+eJ
+eJ
+BN
+mE
+mE
+mE
+mE
+mE
+mE
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+eJ
+eJ
+Hs
+eJ
+sK
+sK
+"}
+(12,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+KG
+KG
+EX
+jo
+ZZ
+nW
+nW
+EX
+fx
+SE
+yP
+yP
+yP
+yP
+yP
+Hs
+OQ
+eJ
+eJ
+tf
+mE
+mE
+mE
+mE
+mE
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+eJ
+eJ
+eJ
+eJ
+sK
+sK
+"}
+(13,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+LF
+LF
+EX
+nW
+nW
+EX
+oi
+OY
+SE
+SE
+yP
+yP
+yP
+yP
+yP
+eJ
+eJ
+eJ
+eJ
+BN
+mE
+mE
+mE
+mE
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+Hc
+BN
+BN
+BN
+Hs
+eJ
+eJ
+eJ
+Hs
+sK
+"}
+(14,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+SE
+SE
+Bi
+Bi
+SE
+lj
+SE
+SE
+yP
+yP
+yP
+yP
+yP
+yP
+eJ
+eJ
+SW
+Hs
+BN
+mE
+mE
+mE
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+Hs
+Lc
+eJ
+Hs
+Hs
+sK
+"}
+(15,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+yP
+yP
+yP
+oM
+IA
+Xw
+RK
+AP
+FT
+yP
+yP
+IA
+yP
+yP
+bt
+yP
+Hs
+eJ
+eJ
+Hs
+BN
+qr
+mE
+mE
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+Hs
+Hs
+eJ
+Hs
+Hs
+sK
+"}
+(16,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+bt
+yP
+yP
+yP
+yP
+Xw
+Xw
+EA
+IA
+IA
+Xw
+IA
+Ox
+GT
+an
+pm
+IA
+IA
+IA
+IA
+IA
+IA
+bt
+BN
+BN
+BN
+tf
+tf
+BN
+mE
+mE
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+Hs
+eJ
+eJ
+aF
+Hs
+sK
+"}
+(17,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Xw
+Xw
+RQ
+Xw
+Xw
+Xw
+Xw
+Xw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+bP
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+ys
+BN
+hM
+Aq
+Aq
+Ot
+sg
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+eJ
+eJ
+eJ
+bE
+Hs
+sK
+"}
+(18,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Bo
+wY
+MK
+MK
+MK
+MK
+wR
+WX
+du
+wR
+wR
+MK
+MK
+MK
+MK
+nK
+Du
+kT
+kT
+eD
+eD
+rU
+Vx
+Vx
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+Ci
+Ci
+Ci
+BN
+Hn
+ia
+ia
+ia
+EW
+Hs
+sK
+"}
+(19,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+wM
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+ys
+vw
+xq
+Aq
+kW
+fV
+sg
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+Ci
+BN
+BN
+Sa
+To
+CR
+pD
+cJ
+eJ
+sK
+"}
+(20,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+JU
+Uw
+IA
+IA
+IA
+XH
+Uw
+Uw
+Uw
+Uw
+Uw
+IA
+IA
+IA
+GL
+bt
+uI
+tf
+BN
+Cn
+BN
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+Vx
+Ht
+wd
+eC
+xQ
+hs
+cJ
+eJ
+sK
+"}
+(21,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+Uw
+JU
+Uw
+IA
+IA
+IA
+XH
+Uw
+Uw
+Uw
+Uw
+Uw
+IA
+IA
+yP
+yP
+bt
+yP
+sG
+BN
+tf
+fa
+KR
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+Ss
+iG
+mm
+vD
+cJ
+eJ
+sK
+"}
+(22,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Xw
+yP
+yP
+Xw
+yP
+yP
+yP
+Xw
+Uw
+JU
+Uw
+IA
+IA
+IA
+IA
+Uw
+eh
+Uw
+Uw
+bI
+IA
+IA
+yP
+yP
+yP
+yP
+Br
+tf
+tf
+tf
+tf
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+tA
+mj
+An
+fC
+fC
+UN
+eJ
+eJ
+"}
+(23,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Xw
+yP
+yP
+yP
+yP
+yP
+yP
+Xw
+Uw
+JU
+Uw
+IA
+IA
+yP
+IA
+Uw
+Uw
+Uw
+Uw
+Uw
+IA
+yP
+yP
+yP
+yP
+yP
+yP
+BN
+tf
+tf
+BN
+BN
+qs
+Ci
+Ci
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+tA
+BN
+Hs
+Hs
+zx
+Hs
+eJ
+eJ
+"}
+(24,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+Xw
+Xw
+Xw
+yP
+yP
+yP
+Xw
+Xw
+Uw
+JU
+Uw
+IA
+yP
+yP
+IA
+IA
+IA
+KT
+IA
+IA
+IA
+yP
+yP
+yP
+yP
+yP
+yP
+BN
+BN
+Ri
+BN
+qs
+qs
+BN
+xX
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+mE
+tA
+tf
+Hs
+Hs
+Hs
+Hs
+eJ
+eJ
+"}
+(25,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+yP
+yP
+Xw
+Xw
+Xw
+Uw
+JU
+Uw
+IA
+yP
+yP
+yP
+yP
+yP
+bt
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+BN
+BN
+BN
+tf
+qs
+qs
+Ci
+BN
+Ci
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+mE
+tA
+tf
+eJ
+Hs
+Hs
+Hs
+eJ
+eJ
+"}
+(26,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+Xw
+Xw
+Uw
+JU
+Uw
+IA
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+tf
+tf
+tf
+tf
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+mE
+mE
+tA
+tf
+eJ
+Zj
+gi
+Hs
+Hs
+eJ
+"}
+(27,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+Xw
+Xw
+Uw
+JU
+Uw
+IA
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+bt
+bt
+tf
+tf
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+mE
+mE
+tA
+tf
+eJ
+eJ
+eJ
+Hs
+eJ
+eJ
+"}
+(28,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+wl
+wl
+wl
+HM
+HM
+HM
+HM
+yP
+Xw
+Uw
+JU
+Uw
+IA
+IA
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+ME
+AO
+tf
+BN
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+mE
+mE
+BN
+tA
+BN
+eJ
+eJ
+Eg
+eJ
+Eg
+Hs
+"}
+(29,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+wl
+wl
+wl
+HM
+HM
+HM
+HM
+yP
+Xw
+Uw
+JU
+Uw
+IA
+IA
+yP
+yP
+yP
+Qp
+Qp
+Qp
+Qp
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+Tr
+AO
+BN
+BN
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+mE
+mE
+BN
+BN
+tA
+BN
+eJ
+Eg
+Eg
+Gq
+IP
+IP
+"}
+(30,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+wl
+wl
+wl
+wl
+HM
+HM
+HM
+Xw
+Xw
+Uw
+JU
+Uw
+IA
+IA
+IA
+yP
+yP
+Qp
+Ml
+Yy
+Qp
+yP
+yP
+yP
+pl
+Xw
+yP
+bt
+ME
+AO
+BN
+BN
+BN
+IU
+BN
+tf
+fa
+tf
+tf
+tf
+BN
+BN
+AD
+tf
+BN
+Wn
+tA
+tf
+eJ
+eJ
+Eg
+jQ
+Eg
+IP
+"}
+(31,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+wl
+wl
+wl
+wl
+wl
+wl
+wl
+wl
+wl
+wl
+wl
+wl
+WK
+lJ
+Uw
+JU
+Uw
+IA
+IA
+IA
+yP
+yP
+Qp
+Tv
+Jv
+Qp
+yP
+vZ
+IA
+Mp
+IA
+yP
+bt
+bt
+bt
+BN
+tf
+iu
+fF
+AI
+fF
+fF
+fF
+ya
+LH
+fF
+fF
+fF
+fF
+AI
+fF
+NB
+tf
+eJ
+OQ
+IP
+IP
+Eg
+Eg
+"}
+(32,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+wl
+RA
+RA
+QE
+QE
+QE
+QE
+QE
+QE
+QE
+QE
+QE
+rL
+ne
+Uw
+JU
+Uw
+LS
+DW
+DW
+Pi
+sZ
+sZ
+er
+er
+sZ
+sZ
+Ly
+Ze
+Ze
+Ze
+TA
+bt
+gR
+gR
+gR
+fF
+jv
+DE
+Re
+aO
+aO
+aO
+Re
+Re
+aO
+aO
+aO
+aO
+Re
+kl
+cE
+iu
+NE
+NE
+ua
+yh
+IP
+Eg
+"}
+(33,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+wl
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+Cq
+zN
+Uw
+wM
+Uw
+cX
+Oj
+Oj
+ga
+XX
+pZ
+pZ
+pZ
+LY
+YB
+Oj
+Oj
+Oj
+ga
+ga
+Cj
+aO
+aO
+aO
+aO
+kE
+se
+Ut
+bU
+bU
+Ts
+gJ
+gJ
+gJ
+bU
+bU
+gJ
+oT
+St
+cE
+Sa
+To
+CR
+pD
+sW
+IP
+eJ
+"}
+(34,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+Ty
+xA
+xA
+xA
+xA
+xA
+xA
+xA
+xA
+xA
+xA
+xA
+xA
+FJ
+du
+WC
+du
+el
+du
+wY
+Nq
+YF
+Xb
+Xb
+Xb
+Xb
+gP
+wR
+du
+wY
+Nq
+wY
+uj
+sj
+RN
+sj
+RN
+sj
+RN
+nt
+Pp
+Pp
+hJ
+vy
+vy
+vy
+Tj
+Pp
+Pp
+Kf
+OF
+HR
+wd
+eC
+xQ
+hs
+rb
+Hs
+Hs
+"}
+(35,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+Ty
+pn
+nE
+nE
+nE
+nE
+nE
+nE
+nE
+nE
+nE
+nE
+nE
+zN
+Uw
+wM
+Uw
+cX
+TD
+TD
+TD
+XX
+SH
+eV
+eV
+eV
+YB
+zQ
+TD
+TD
+TD
+TD
+Cj
+Qs
+Qs
+Qs
+Qs
+ar
+CP
+vl
+vl
+vl
+hg
+hg
+vl
+vl
+vl
+vl
+hg
+hg
+St
+cE
+Ss
+iG
+mm
+vD
+rb
+eJ
+Eg
+"}
+(36,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+jL
+sK
+Ty
+RA
+nu
+yS
+yS
+yS
+yS
+yS
+yS
+yS
+yS
+yS
+jD
+FQ
+Uw
+JU
+Uw
+ov
+DN
+DN
+EE
+sZ
+sZ
+AG
+xP
+sZ
+sZ
+bT
+FP
+DN
+DN
+rP
+bt
+oP
+oP
+st
+st
+uB
+cr
+qF
+Qs
+Qs
+Qs
+qF
+qF
+Qs
+Qs
+Qs
+Qs
+qF
+xj
+cE
+PV
+An
+fC
+An
+ob
+eJ
+Ug
+"}
+(37,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+VQ
+sK
+Ty
+wl
+hG
+wl
+HB
+HB
+HB
+HB
+HB
+HB
+RA
+HM
+bt
+lJ
+Uw
+wM
+Uw
+Xw
+Xw
+fR
+uz
+sZ
+jl
+BJ
+Lm
+aN
+sZ
+yP
+op
+Le
+vZ
+yP
+bt
+bt
+bt
+GW
+tf
+PV
+st
+yK
+st
+AM
+st
+fJ
+PV
+dr
+st
+st
+st
+yK
+st
+ZC
+sz
+eJ
+eJ
+eJ
+eJ
+eJ
+Pl
+"}
+(38,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+HB
+Jz
+Jz
+Jz
+Jz
+HB
+yP
+yP
+yP
+Xw
+Uw
+CZ
+MK
+cU
+cU
+Uj
+mU
+pi
+Ud
+xZ
+cK
+al
+sZ
+yP
+yP
+pl
+yP
+yP
+bt
+ME
+AO
+tf
+tf
+tf
+hm
+HF
+tf
+tf
+tf
+BN
+BN
+tf
+tf
+Ri
+tf
+tf
+Oh
+tA
+BN
+eJ
+eJ
+ak
+eJ
+Hs
+Hs
+"}
+(39,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+Jz
+Jz
+Jz
+Jz
+Jz
+HB
+yP
+yP
+yP
+Xw
+Uw
+wM
+Uw
+Xw
+Xw
+Vh
+hq
+sZ
+dd
+Mm
+bh
+ps
+sZ
+yP
+yP
+yP
+yP
+yP
+bt
+Tr
+AO
+tf
+tf
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+tA
+BN
+Hs
+Jk
+eJ
+eJ
+Hs
+sK
+"}
+(40,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+Jz
+Jz
+Jz
+Jz
+Jz
+HB
+yP
+yP
+yP
+Xw
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+yP
+sZ
+sZ
+sZ
+sZ
+sZ
+sZ
+yP
+yP
+yP
+yP
+yP
+bt
+ME
+AO
+BN
+tf
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+tA
+BN
+eJ
+eJ
+eJ
+Hs
+Hs
+sK
+"}
+(41,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+Jz
+Jz
+Jz
+Jz
+Jz
+HB
+yP
+yP
+IA
+Xw
+Uw
+JU
+Uw
+Xw
+Xw
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+bt
+bt
+BN
+Zn
+BN
+qs
+qs
+qs
+Ci
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+BN
+eJ
+eJ
+Hs
+Hs
+Hs
+sK
+"}
+(42,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+HB
+Jz
+Jz
+HB
+HB
+HB
+yP
+yP
+IA
+Xw
+Uw
+JU
+Uw
+Xw
+Xw
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+BN
+BN
+BN
+BN
+qs
+qs
+qs
+Ci
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+BN
+eJ
+Hs
+Hs
+Hs
+sK
+sK
+"}
+(43,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+HB
+Wj
+Wj
+HB
+yP
+yP
+yP
+Xw
+IA
+Xw
+Uw
+JU
+Uw
+Xw
+Xw
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+tf
+tf
+BN
+BN
+qs
+qs
+qs
+BN
+dy
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+tA
+BN
+eJ
+eJ
+eJ
+Hs
+sK
+sK
+"}
+(44,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+mh
+dW
+MC
+mh
+yP
+ro
+ro
+ZX
+Xd
+IA
+Uw
+JU
+Uw
+Xw
+Xw
+IA
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+dy
+tf
+BN
+BN
+qs
+qs
+BN
+BN
+BN
+Ci
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+tf
+eJ
+eJ
+eJ
+eJ
+sK
+sK
+"}
+(45,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+OZ
+OZ
+OZ
+mS
+mh
+mh
+mh
+mh
+aP
+ro
+bG
+bG
+Hh
+gf
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+yP
+yP
+IA
+pl
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+BN
+tf
+Ri
+BN
+qs
+qs
+qs
+qs
+Ci
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+tf
+eJ
+eJ
+Hs
+eJ
+sK
+sK
+"}
+(46,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+aP
+ro
+aP
+aP
+QR
+ro
+ro
+iW
+Xd
+Uw
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+IA
+IA
+IA
+Ln
+IA
+IA
+IA
+yP
+yP
+yP
+yP
+yP
+BN
+BN
+wq
+BN
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+fH
+qs
+qs
+qs
+tA
+tf
+eJ
+eJ
+Hs
+Hs
+sK
+sK
+"}
+(47,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+QR
+jd
+bG
+bG
+bG
+bG
+NG
+bG
+Xd
+Uw
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+IA
+Uw
+Hb
+Uw
+Uw
+Hb
+IA
+IA
+yP
+yP
+yP
+yP
+BN
+tf
+tf
+BN
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+BN
+eJ
+Hs
+eJ
+Hs
+eJ
+sK
+"}
+(48,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+QR
+bG
+QR
+QR
+QR
+ro
+ro
+JB
+Xd
+Uw
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+IA
+Uw
+Uw
+Uw
+Uw
+Uw
+Xw
+IA
+Xw
+yP
+yP
+yP
+Ri
+DQ
+DQ
+tf
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+Hn
+NE
+NE
+ia
+vR
+eJ
+sK
+"}
+(49,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+aP
+bG
+QR
+aP
+aP
+ro
+JB
+bG
+Hh
+gf
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+XH
+Uw
+Uw
+Uw
+Uw
+Uw
+Xw
+IA
+Xw
+yP
+bt
+yP
+BN
+oe
+DQ
+tf
+tf
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+tA
+Sa
+To
+CR
+pD
+Po
+eJ
+sK
+"}
+(50,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+aP
+bG
+aP
+yP
+yP
+ro
+ro
+ZX
+Xd
+Xw
+Uw
+JU
+Uw
+Xw
+Xw
+Xw
+XH
+Uw
+Uw
+Uw
+Uw
+Uw
+Xw
+IA
+IA
+sw
+bt
+Ve
+Hf
+BN
+UW
+BN
+tf
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+Vx
+TQ
+wd
+eC
+xQ
+hs
+Po
+eJ
+sK
+"}
+(51,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+aP
+bG
+aP
+yP
+yP
+yP
+yP
+yP
+IA
+Xw
+Uw
+wM
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+ap
+vw
+sL
+Aq
+BN
+Aq
+SK
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+Ss
+iG
+mm
+vD
+Po
+eJ
+sK
+"}
+(52,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+Yq
+bG
+Yq
+yP
+yP
+yP
+yP
+yP
+IA
+Xw
+Uw
+rn
+Nq
+MK
+MK
+MK
+MK
+du
+wR
+wR
+du
+wR
+MK
+MK
+MK
+MK
+sI
+Du
+Lx
+kT
+eD
+eD
+rU
+Vx
+Vx
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+qs
+qs
+qs
+PV
+An
+fC
+fC
+mr
+eJ
+sK
+"}
+(53,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+OZ
+OZ
+OZ
+mS
+Yq
+bG
+Yq
+TN
+yP
+yP
+yP
+yP
+IA
+Xw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+Uw
+ap
+vw
+wp
+Aq
+Aq
+Ot
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+HF
+BN
+qs
+qs
+BN
+eJ
+Hs
+Hs
+eJ
+sK
+sK
+"}
+(54,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+Yq
+bG
+Yq
+TN
+TN
+yP
+yP
+yP
+IA
+Xw
+Xw
+Le
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+Xw
+IA
+IA
+Xw
+IA
+IA
+bt
+BN
+BN
+BN
+tf
+tf
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+qs
+sz
+tf
+qs
+BN
+BN
+eJ
+Hs
+Hs
+eJ
+sK
+sK
+"}
+(55,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+bt
+yP
+yP
+Xw
+Xw
+yP
+yP
+IA
+IA
+IA
+IA
+yP
+yP
+yP
+yP
+bt
+yP
+Hs
+Hs
+eJ
+eJ
+tf
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+qs
+qs
+BN
+BN
+Hs
+eJ
+Hs
+eJ
+sK
+sK
+"}
+(56,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+Hs
+ak
+eJ
+Zj
+tf
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+Hs
+eJ
+sK
+sK
+sK
+sK
+"}
+(57,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+Zj
+ml
+eJ
+eJ
+BN
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+eJ
+eJ
+sK
+sK
+sK
+sK
+"}
+(58,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+Hs
+eJ
+eJ
+tf
+qs
+qs
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+BN
+BN
+eJ
+Hs
+sK
+sK
+sK
+sK
+"}
+(59,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+Hs
+lW
+eJ
+BN
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+qs
+BN
+BN
+BN
+tf
+Hs
+Hs
+sK
+sK
+sK
+sK
+"}
+(60,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+Hs
+Hs
+eJ
+BN
+BN
+BN
+tf
+tf
+tf
+tf
+tf
+tf
+tf
+tf
+BN
+BN
+yb
+yb
+tf
+tf
+Hs
+sK
+sK
+sK
+sK
+sK
+"}
+(61,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+eJ
+Hs
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+ak
+eJ
+eJ
+Eg
+Eg
+Eg
+Eg
+Hs
+Hs
+sK
+sK
+sK
+sK
+sK
+"}
+(62,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+Hs
+eJ
+un
+Hs
+Hs
+Hs
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+Eg
+Eg
+Eg
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(63,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+eJ
+eJ
+Hs
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+Eg
+Eg
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(64,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+TN
+TN
+TN
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+ak
+Hs
+Hs
+eJ
+Hs
+Hs
+eJ
+Hs
+Hs
+eJ
+eJ
+Hs
+Hs
+Hs
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(65,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+yP
+yP
+sK
+yP
+sK
+yP
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+Hs
+eJ
+Hs
+aF
+Hs
+Hs
+Hs
+eJ
+eJ
+Hs
+Hs
+Hs
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(66,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+eJ
+eJ
+eJ
+Hs
+Hs
+Hs
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(67,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+eJ
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(68,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+eJ
+eJ
+eJ
+eJ
+eJ
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(69,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}
+(70,1,1) = {"
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+sK
+"}

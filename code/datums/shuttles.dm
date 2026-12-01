@@ -554,8 +554,8 @@
 	token_icon_state = "ship_tiny_generic"
 	prefix = "ISV"
 
-/datum/map_template/shuttle/subshuttles/beetle
-	file_name = "independent_beetle"
-	name = "Beetle-class Fuel Tug"
+/datum/map_template/shuttle/subshuttles/leech
+	file_name = "independent_leech"
+	name = "Leech-class Boarding Cutter"
 	token_icon_state = "ship_tiny_generic"
 	prefix = "ISV"

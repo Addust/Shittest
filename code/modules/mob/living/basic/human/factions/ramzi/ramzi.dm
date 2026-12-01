@@ -403,17 +403,22 @@
 	projectile_sound = 'sound/weapons/gun/pistol/asp.ogg'
 	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/ensign
 
-/mob/living/basic/human/ramzi/ranged/officer/asp/coordinator
+/mob/living/basic/human/ramzi/ranged/officer/opportunist
 	name = "Ramzi Clique Adjunct" //these guys specifically are basically inter-cell liaisons that are. Very Rare but good enough at mediating conflicts that the mistress makes sure cells that do important shit have them
-	desc = "A deserter from the Gorlex Marauders turned pirate. They glare down at you, clad in a towering greatcoat which seems to lack the battle-damage or patchwork repairs common of most Clique uniform."
-	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/coordinator
+	desc = "A deserter from the Gorlex Marauders turned pirate. They glare down at you, clad in a towering greatcoat free of the battle-damage common to Clique officers, training a pristine Opportunist lorentz revolver towards you."
+	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/officer/coordinator
+	l_hand = /obj/item/gun/energy/cybersun/lorentz/opportunist
+	casing_type = null
+	projectile_type = /obj/projectile/beam/lorentz
+	projectile_sound = 'sound/weapons/gun/cybersun/lorentz.ogg'
+	burst_shots = 1 //HITSCAN IS EVIL and i dont want it to feel too fucked
 
 /mob/living/basic/human/ramzi/ranged/officer/smg
 	name = "Ramzi Clique Commander"
 	desc = "A deserter from the Gorlex Marauders turned pirate, clad in well-maintained officer garbs. They cradle a lightweight submachinegun in their hands, sweeping it side-to-side."
 	casing_type = /obj/item/ammo_casing/c10mm
 	projectile_sound = 'sound/weapons/gun/smg/cobra.ogg'
-	l_hand =/obj/item/gun/ballistic/automatic/smg/cobra
+	l_hand = /obj/item/gun/ballistic/automatic/smg/cobra
 
 	armor_base = /obj/item/clothing/suit/armor/ramzi/officer
 
@@ -554,6 +559,41 @@
 	grenade_type = /obj/item/grenade/spawnergrenade/quadrotor/coalition/ramzi
 	grenade_count = 2
 	callout_set =  /datum/ai_callout_set/human/ramzi/drone
+
+/* Cybersun Gun Ranged */
+
+/mob/living/basic/human/ramzi/ranged/cs_gauss
+	name = "Ramzi Clique Amender"
+	desc = "A deserter from the Gorlex Marauders turned pirate. They cradle an Amend pistol in their tattered gloves, holding the fragile weapon close to themselves."
+	l_hand = /obj/item/gun/ballistic/cs_gauss/rectifier/export //the homing versions will get a unique subtype to actually implement that behaviour because cybersun guns are evil as hell
+	casing_type = null
+	projectile_type = /obj/item/ammo_casing/caseless/gauss/tavsha
+	projectile_sound = 'sound/weapons/gun/cybersun/gauss.ogg'
+
+/mob/living/basic/human/ramzi/ranged/cs_gauss/smg
+	name = "Ramzi Clique Divergent"
+	desc = "A deserter from the Gorlex Marauders turned pirate. They calmly wield a Divergence gauss SMG, training its crude-by-comparison ironsights towards you."
+	l_hand = /obj/item/gun/ballistic/cs_gauss/convergence/export
+
+/mob/living/basic/human/ramzi/ranged/cs_gauss/homing
+	name = "Ramzi Clique Rectifier"
+	desc = "A deserter from the Gorlex Marauders turned pirate. They cradle a Rectifier pistol in their tattered gloves, firmly grasping the weapon as if it were a status symbol while its targeting system is guided towards you."
+	l_hand = /obj/item/gun/ballistic/cs_gauss/rectifier
+
+/*
+TODO: PUT THE SHIT THAT ACTUALLY LETS THESE GUYS HOME HERE!!!!
+*/
+
+/mob/living/basic/human/ramzi/ranged/cs_gauss/homing/smg
+	name = "Ramzi Clique Troubleshooter"
+	desc = "A deserter from the Gorlex Marauders turned pirate. A Convergence submachinegun is cradled in their tattered gloves, targeting system searching for the weak."
+	l_hand = /obj/item/gun/ballistic/cs_gauss/convergence
+
+/mob/living/basic/human/ramzi/ranged/cs_gauss/homing/rifle
+	name = "Ramzi Clique Troubleshooter"
+	desc = "A deserter from the Gorlex Marauders turned pirate. They clutch an advanced Cybersun homing rifle in their combat gloves, already marking you for its targeting computer."
+	l_hand = /obj/item/gun/ballistic/cs_gauss/vector
+	projectile_type = /obj/item/ammo_casing/caseless/gauss/deusha
 
 /* Space Ranged */
 

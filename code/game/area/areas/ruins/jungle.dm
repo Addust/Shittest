@@ -20,75 +20,90 @@
 	name = "Butcher's Shed"
 	icon_state = "red"
 
-// Abandoned Airbase
+// Cybersun Depot sorry airbase
 
-/area/ruin/jungle/airbase
-	name = "Airbase"
+/area/ruin/jungle/cybersun_depot
+	name = "Cybersun Depot"
 	icon_state = "green"
 
-/area/ruin/jungle/airbase/command
-	name = "Airbase Command"
+/area/ruin/jungle/cybersun_depot/caves
+	name = "Cybersun Depot Caves"
+
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels
+	name = "Cybersun Depot Fuel Tunnel"
+
+/area/ruin/jungle/cybersun_depot/caves/southern
+	name = "Cybersun Depot Entrance Caves"
+
+/area/ruin/jungle/cybersun_depot/caves/central
+	name = "Cybersun Depot Central Cavern"
+
+/area/ruin/jungle/cybersun_depot/caves/north
+	name = "Cybersun Depot Northern Caves"
+
+/area/ruin/jungle/cybersun_depot/command
+	name = "Cybersun Depot Command"
 	icon_state = "bridge"
 
-/area/ruin/jungle/airbase/cargo
-	name = "Airbase Warehouse"
-	icon_state = "supply"
+/area/ruin/jungle/cybersun_depot/command/lobby
+	name = "Cybersun Depot Command Lobby"
 
-/area/ruin/jungle/airbase/hangar
-	name = "Airbase Hangar"
-	icon_state = "hangar"
+/area/ruin/jungle/cybersun_depot/command/control
+	name = "Cybersun Depot Control Room"
 
-/area/ruin/jungle/airbase/engineering
-	name = "Airbase Engineering"
-	icon_state = "dk_yellow"
+/area/ruin/jungle/cybersun_depot/command/offices
+	name = "Cybersun Depot Command Offices"
 
-/area/ruin/jungle/airbase/fueltanks
-	name = "Airbase Fuel Tanks"
-	icon_state = "dk_yellow"
-
-/area/ruin/jungle/airbase/med
-	name = "Airbase Medical"
-	icon_state = "med_office"
-
-/area/ruin/jungle/airbase/dorms
-	name = "Airbase Quarters"
-	icon_state = "crew_quarters"
-
-/area/ruin/jungle/airbase/canteen
-	name = "Airbase Mess Hall"
-	icon_state = "cafeteria"
-
-/area/ruin/jungle/airbase/bar
-	name = "Airbase Bar"
-	icon_state = "cafeteria"
-
-/area/ruin/jungle/airbase/armory
-	name = "Airbase Armory"
+/area/ruin/jungle/cybersun_depot/checkpoint
+	name = "Cybersun Depot Checkpoint"
 	icon_state = "red"
 
-/area/ruin/jungle/airbase/shed
-	name = "Airbase Shed"
+/area/ruin/jungle/cybersun_depot/cargo
+	name = "Cybersun Depot Warehouse"
+	icon_state = "supply"
+
+/area/ruin/jungle/cybersun_depot/cargo/one
+	name = "Cybersun Depot Warehouse One"
+
+/area/ruin/jungle/cybersun_depot/cargo/two
+	name = "Cybersun Depot Warehouse Two"
+
+/area/ruin/jungle/cybersun_depot/engineering
+	name = "Cybersun Depot Engineering"
+	icon_state = "dk_yellow"
+
+/area/ruin/jungle/cybersun_depot/robot_workshop
+	name = "Cybersun Depot Robotics Workshop"
+	icon_state = "yellow"
+
+/area/ruin/jungle/cybersun_depot/fueltanks
+	name = "Cybersun Depot Fuel Bay"
+	icon_state = "dk_yellow"
+
+/area/ruin/jungle/cybersun_depot/med
+	name = "Cybersun Depot Medical"
+	icon_state = "med_office"
+
+/area/ruin/jungle/cybersun_depot/dorms
+	name = "Cybersun Depot Quarters"
+	icon_state = "crew_quarters"
+
+/area/ruin/jungle/cybersun_depot/canteen
+	name = "Cybersun Depot Mess Hall"
+	icon_state = "cafeteria"
+
+/area/ruin/jungle/cybersun_depot/armory
+	name = "Cybersun Depot Troubleshooter Ready Room"
+	icon_state = "red"
+
+/area/ruin/jungle/cybersun_depot/supply_shed
+	name = "Ramzi Clique Shed"
 	icon_state = "storage"
 
-/area/ruin/jungle/airbase/exterior
-	name = "Airbase Exterior"
+/area/ruin/jungle/cybersun_depot/exterior
+	name = "Cybersun Depot Exterior"
 	outdoors = TRUE
 	allow_weather = TRUE
-
-/area/ruin/jungle/airbase/exterior/north
-	name = "Airbase Northern Exterior"
-
-/area/ruin/jungle/airbase/exterior/fuel
-	name = "Airbase Fueling Depot Exterior"
-
-/area/ruin/jungle/airbase/exterior/south
-	name = "Airbase Southern Exterior"
-
-/area/ruin/jungle/airbase/inactive_fighter
-	name = "Deserviced Fighter"
-
-/area/ruin/jungle/airbase/wrecked_fighter
-	name = "Rusting Wreckage"
 
 
 // Syndicate fort

@@ -18,11 +18,11 @@
 	suffix = "jungle_swampfever.dmm"
 	ruin_tags = list(RUIN_TAG_MEDIUM_LOOT, RUIN_TAG_LIVEABLE)
 
-/datum/map_template/ruin/jungle/airbase
-	name = "Abandoned Airbase"
-	id = "airbase"
-	description = "An abandoned airbase dating back to the ICW, partially scuttled, and moved right back into by the Ramzi Clique."
-	suffix = "jungle_bombed_starport.dmm"
+/datum/map_template/ruin/jungle/cybersun_depot
+	name = "Abandoned Cybersun Depot"
+	id = "cybersun_depot"
+	description = "An ICW-era Cybersun resupply post and fuelling station used to great effect by the Gorlex Marauders, until it was abandoned towards the end of the war. The Ramzi Clique have since moved back in, fully intent on using the site to prey on shipping... just as soon as they finish retaking its warehouses."
+	suffix = "jungle_cybersun_depot.dmm"
 	ruin_tags = list(RUIN_TAG_HARD_COMBAT, RUIN_TAG_MAJOR_LOOT, RUIN_TAG_HAZARDOUS, RUIN_TAG_LIVEABLE)
 
 /datum/map_template/ruin/jungle/cavecrew
