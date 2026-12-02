@@ -565,10 +565,10 @@
 /mob/living/basic/human/ramzi/ranged/cs_gauss
 	name = "Ramzi Clique Amender"
 	desc = "A deserter from the Gorlex Marauders turned pirate. They cradle an Amend pistol in their tattered gloves, holding the fragile weapon close to themselves."
-	l_hand = /obj/item/gun/ballistic/cs_gauss/rectifier/export //the homing versions will get a unique subtype to actually implement that behaviour because cybersun guns are evil as hell
-	casing_type = null
-	projectile_type = /obj/projectile/bullet/gauss/tavsha
+	l_hand = /obj/item/gun/ballistic/cs_gauss/rectifier/export //homing versions get subtyped as homing so its very obvious to mappers that these guys are evil
 	projectile_sound = 'sound/weapons/gun/cybersun/gauss.ogg'
+	projectile_type = /obj/projectile/bullet/gauss/tavsha
+	casing_type = null
 
 /mob/living/basic/human/ramzi/ranged/cs_gauss/smg
 	name = "Ramzi Clique Divergent"
@@ -579,10 +579,6 @@
 	name = "Ramzi Clique Rectifier"
 	desc = "A deserter from the Gorlex Marauders turned pirate. They cradle a Rectifier pistol in their tattered gloves, firmly grasping the weapon as if it were a status symbol while its targeting system is guided towards you."
 	l_hand = /obj/item/gun/ballistic/cs_gauss/rectifier
-
-/*
-TODO: PUT THE SHIT THAT ACTUALLY LETS THESE GUYS HOME HERE!!!!
-*/
 
 /mob/living/basic/human/ramzi/ranged/cs_gauss/homing/smg
 	name = "Ramzi Clique Troubleshooter"

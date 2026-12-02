@@ -728,6 +728,7 @@
 #include "code\datums\components\ai\ai_flashlight.dm"
 #include "code\datums\components\ai\ai_magazine.dm"
 #include "code\datums\components\ai\ai_morale.dm"
+#include "code\datums\components\ai\ai_smart_lock.dm"
 #include "code\datums\components\crafting\crafting.dm"
 #include "code\datums\components\crafting\guncrafting.dm"
 #include "code\datums\components\crafting\recipes.dm"
