@@ -350,6 +350,9 @@
 /obj/structure/flora/ash/garden,
 /turf/open/floor/plating/asteroid/dirt/grass/jungle,
 /area/overmap_encounter/planetoid/jungle/explored)
+"gn" = (
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/command/control)
 "gJ" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /obj/structure/cable{
@@ -597,8 +600,8 @@
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/supply_shed)
 "ly" = (
-/turf/template_noop,
-/area/ruin/jungle/cybersun_depot/canteen)
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/exterior)
 "lJ" = (
 /obj/machinery/light/street{
 	pixel_x = 0;
@@ -932,6 +935,9 @@
 "ro" = (
 /turf/closed/wall/mineral/plastitanium/nodiagonal,
 /area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"ru" = (
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/command/control)
 "rL" = (
 /obj/structure/platform/ship_three{
 	dir = 4
@@ -984,12 +990,8 @@
 /turf/open/floor/plating/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
 "sk" = (
-/obj/effect/landmark/subship{
-	subship_template = /datum/map_template/shuttle/subshuttles/leech;
-	dir = 2
-	},
-/turf/template_noop,
-/area/template_noop)
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/command/offices)
 "st" = (
 /obj/structure/platform/ship_three{
 	dir = 8
@@ -1057,8 +1059,7 @@
 "tr" = (
 /obj/machinery/door/poddoor/shutters{
 	id = "jungle_csun_depot_checkpoint_bots";
-	dir = 4;
-	close_exception = 1
+	dir = 4
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
@@ -1375,7 +1376,7 @@
 	id = "csun_depot_exteriorbots"
 	},
 /turf/open/floor/plasteel/tech,
-/area/ruin/jungle/cybersun_depot/caves/southern)
+/area/ruin/jungle/cybersun_depot/exterior)
 "AP" = (
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
@@ -1893,7 +1894,7 @@
 /obj/effect/turf_decal/rechargefloor,
 /mob/living/simple_animal/hostile/automated/quadrotor/cybersun/ramzi,
 /turf/open/floor/plasteel/tech,
-/area/ruin/jungle/cybersun_depot/caves/southern)
+/area/ruin/jungle/cybersun_depot/exterior)
 "MK" = (
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -2100,6 +2101,9 @@
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/exterior)
+"Rp" = (
+/turf/template_noop,
+/area/ruin/jungle/cybersun_depot/command/control)
 "Ru" = (
 /obj/machinery/door/firedoor/border_only{
 	close_exception = 1
@@ -2168,6 +2172,9 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
+"Su" = (
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/command/lobby)
 "SE" = (
 /turf/closed/wall/concrete/reinforced,
 /area/ruin/jungle/cybersun_depot/supply_shed)
@@ -2224,7 +2231,7 @@
 /obj/effect/turf_decal/rechargefloor,
 /mob/living/simple_animal/hostile/automated/rover/coalition/dmr/ramzi,
 /turf/open/floor/plasteel/tech,
-/area/ruin/jungle/cybersun_depot/caves/southern)
+/area/ruin/jungle/cybersun_depot/exterior)
 "Ts" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /obj/structure/cable{
@@ -2424,6 +2431,9 @@
 "XX" = (
 /turf/template_noop,
 /area/ruin/jungle/cybersun_depot/cargo/one)
+"Yp" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/ruin/jungle/cybersun_depot/command/control)
 "Yq" = (
 /turf/template_noop,
 /area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
@@ -3446,7 +3456,7 @@ eJ
 eJ
 eJ
 sK
-sk
+sK
 "}
 (13,1,1) = {"
 YB
@@ -4622,8 +4632,8 @@ yP
 yP
 yP
 bt
-bt
-bt
+ly
+ly
 tf
 tf
 BN
@@ -4942,8 +4952,8 @@ IA
 Mp
 yP
 bt
-bt
-bt
+ly
+ly
 BN
 tf
 iu
@@ -5422,8 +5432,8 @@ Xw
 Le
 yP
 bt
-bt
-bt
+ly
+ly
 GW
 tf
 PV
@@ -5470,7 +5480,7 @@ wl
 mR
 mR
 mR
-gP
+Su
 mR
 mR
 mR
@@ -5634,7 +5644,7 @@ gP
 gP
 gP
 gP
-Jz
+Wj
 Jz
 Jz
 Jz
@@ -5742,8 +5752,8 @@ yP
 yP
 yP
 bt
-bt
-bt
+ly
+ly
 BN
 Zn
 BN
@@ -6031,7 +6041,7 @@ nE
 mR
 mR
 mR
-gP
+Su
 mR
 mR
 mh
@@ -6105,10 +6115,10 @@ VQ
 pi
 pi
 pi
-ly
+ns
 xA
 my
-mS
+sk
 mS
 mS
 mS
@@ -6193,8 +6203,8 @@ mS
 mS
 mS
 mS
-Xf
-QR
+yW
+aP
 jd
 bG
 bG
@@ -6270,11 +6280,11 @@ yW
 yW
 yW
 yW
+yW
 mS
 mS
-mS
-Xf
-QR
+yW
+aP
 bG
 QR
 QR
@@ -6350,7 +6360,7 @@ yW
 mS
 mS
 mS
-mS
+yW
 mS
 mS
 yW
@@ -6421,20 +6431,20 @@ wl
 wl
 wl
 wl
-wl
-wl
-wl
-wl
-wl
-yW
+Yp
+Yp
+Yp
+Yp
+Yp
+Yp
 mS
 mS
 mS
+sk
 mS
 mS
-mS
-yW
-aP
+Xf
+QR
 bG
 aP
 yP
@@ -6500,21 +6510,21 @@ wl
 wl
 wl
 wl
-wl
-wl
-wl
-wl
-wl
-wl
+Yp
+Yp
+Rp
+Rp
+Rp
+Rp
+Yp
+mS
+mS
+mS
 yW
 mS
 mS
-mS
-mS
-mS
-mS
-yW
-aP
+Xf
+QR
 bG
 aP
 yP
@@ -6580,17 +6590,17 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
+Yp
+Rp
+Rp
+Rp
+Rp
+Rp
+Yp
+Yp
 yW
 yW
 yW
-yW
-mS
 mS
 mS
 yW
@@ -6660,14 +6670,14 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
-yW
-mS
+ru
+Rp
+Rp
+Rp
+Rp
+Rp
+Rp
+Yp
 mS
 mS
 mS
@@ -6740,14 +6750,14 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
-yW
-mS
+ru
+Rp
+Rp
+Rp
+Rp
+Rp
+Rp
+gn
 mS
 mS
 mS
@@ -6820,20 +6830,20 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
+ru
+Rp
+Rp
+Rp
+Rp
+Rp
+Rp
+Yp
+mS
+mS
+mS
+mS
+mS
 yW
-mS
-mS
-mS
-mS
-mS
-mS
-Xf
 TN
 TN
 TN
@@ -6900,17 +6910,17 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
+Yp
+Rp
+Rp
+Rp
+Rp
+Rp
+Yp
+Yp
 yW
 yW
 yW
-yW
-mS
 mS
 mS
 yW
@@ -6980,20 +6990,20 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
+Yp
+Yp
+Rp
+Rp
+Rp
+Rp
+Yp
+mS
+mS
+mS
+yW
+mS
+mS
+Xf
 TN
 TN
 TN
@@ -7061,19 +7071,19 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
+Yp
+Yp
+Yp
+Yp
+Yp
+Yp
+mS
+mS
+mS
+sk
+mS
+mS
+Xf
 TN
 TN
 TN
@@ -7146,14 +7156,14 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-TN
+yW
+mS
+mS
+mS
+yW
+mS
+mS
+yW
 TN
 TN
 TN
@@ -7226,14 +7236,14 @@ sK
 sK
 sK
 sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
-sK
+yW
+yW
+yW
+yW
+yW
+yW
+yW
+yW
 sK
 TN
 TN
