@@ -1598,10 +1598,6 @@
 /obj/structure/chair/plastic{
 	dir = 4
 	},
-/mob/living/basic/human/ramzi/ranged/smg{
-	dir = 4;
-	wander = 0
-	},
 /turf/open/floor/plating/asteroid/dirt/jungle/dark,
 /area/ruin/jungle/cybersun_depot/caves/southern)
 "Gq" = (
@@ -1813,6 +1809,12 @@
 	dir = 4;
 	pixel_x = -14;
 	pixel_y = 1
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle/dark,
+/area/ruin/jungle/cybersun_depot/caves/southern)
+"Lq" = (
+/mob/living/basic/human/ramzi/ranged/smg{
+	wander = 0
 	},
 /turf/open/floor/plating/asteroid/dirt/jungle/dark,
 /area/ruin/jungle/cybersun_depot/caves/southern)
@@ -4139,7 +4141,7 @@ JU
 Uw
 IA
 IA
-IA
+Lq
 XH
 Uw
 Uw
