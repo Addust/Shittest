@@ -418,6 +418,7 @@
 	parent_level = null
 	LAZYREMOVE(SSidlenpcpool.idle_mobs_by_virtual_level, "[id]")
 	LAZYREMOVE(SSai_controllers.sleeping_ai_by_virtual_level, "[id]")
+	GLOB.ai_sight_blocker_virtual_levels -= "[id]"
 	SSmapping.virtual_z_translation -= "[id]"
 	parent_map_zone.remove_virtual_level(src)
 	if(up_linkage)
@@ -450,12 +451,15 @@
 	delete_reservation_contents(block_turfs, can_yield = FALSE)
 
 	for(var/turf/turf as anything in block_turfs)
-		// Reset turf
-		turf.empty(RESERVED_TURF_TYPE, RESERVED_TURF_TYPE, null, CHANGETURF_IGNORE_AIR|CHANGETURF_DEFER_CHANGE|CHANGETURF_DEFER_BATCH)
-		// Reset area
+		// Reset area first, so the new space turf doesn't add starlight only to cut it again
 		var/area/old_area = get_area(turf)
 		space_area.contents += turf
-		turf.change_area(old_area, space_area)
+		turf.change_area(old_area, space_area, skip_daylight_refresh = TRUE)
+		// Reset turf, only sweeping with empty() if anything besides lighting is left
+		if(length(turf.contents) > (turf.lighting_object ? 1 : 0))
+			turf.empty(RESERVED_TURF_TYPE, RESERVED_TURF_TYPE, null, CHANGETURF_IGNORE_AIR|CHANGETURF_DEFER_CHANGE|CHANGETURF_DEFER_BATCH)
+		else
+			turf.ChangeTurf(RESERVED_TURF_TYPE, RESERVED_TURF_TYPE, CHANGETURF_IGNORE_AIR|CHANGETURF_DEFER_CHANGE|CHANGETURF_DEFER_BATCH)
 		turf.virtual_z = 0
 		CHECK_TICK
 
@@ -715,8 +719,6 @@
 
 		//now we're on the new z_level, proceed the space drifting
 		stoplag()//Let a diagonal move finish, if necessary
-		arrived.newtonian_move(arrived.inertia_dir)
-		arrived.inertia_moving = TRUE
 
 /turf/closed/indestructible/edge/is_transition_turf()
 	return TRUE
