@@ -15,6 +15,8 @@
 	var/door_id
 
 /obj/structure/hazard/floor/burglar_alarm/contact(mob/target)
+	if(!ismob(target)) //please do not trigger for gunfire its annoying
+		return
 	var/area/alarmed = get_area(src)
 	alarmed.burglaralert(src, door_id)
 	playsound(src, 'sound/machines/click.ogg', 60, TRUE)

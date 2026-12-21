@@ -72,6 +72,10 @@
 	name = "Cybersun Depot Engineering"
 	icon_state = "dk_yellow"
 
+/area/ruin/jungle/cybersun_depot/telecomms
+	name = "Cybersun Depot Telecommunications"
+	icon_state = "dk_yellow"
+
 /area/ruin/jungle/cybersun_depot/robot_workshop
 	name = "Cybersun Depot Robotics Workshop"
 	icon_state = "yellow"
@@ -86,6 +90,10 @@
 
 /area/ruin/jungle/cybersun_depot/dorms
 	name = "Cybersun Depot Quarters"
+	icon_state = "crew_quarters"
+
+/area/ruin/jungle/cybersun_depot/toilet
+	name = "Cybersun Depot Lavatory"
 	icon_state = "crew_quarters"
 
 /area/ruin/jungle/cybersun_depot/canteen
@@ -105,6 +113,8 @@
 	outdoors = TRUE
 	allow_weather = TRUE
 
+/area/ruin/jungle/cybersun_depot/exterior/solars
+	name = "Cybersun Depot Solar Array"
 
 // Syndicate fort
 

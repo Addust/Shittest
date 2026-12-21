@@ -150,6 +150,23 @@
 	lefthand_file = 'icons/mob/inhands/equipment/gear_handle_lefthand.dmi'
 	righthand_file = 'icons/mob/inhands/equipment/gear_handle_righthand.dmi'
 
+/mob/living/basic/human/ramzi/melee/atmos_tech
+	name = "Ramzi Clique Firefighter"
+	desc = "An imposing deserter from the Gorlex Marauders turned pirate. This one has a gigantic fire-axe, and seems particularly displeased with your presence."
+	l_hand = /obj/item/melee/axe/fire
+	weapon_drop_chance = 100
+	melee_damage_lower = 35 //cackling maliciously
+	melee_damage_upper = 35
+	sharpness = SHARP_EDGED // an axe, not a knife like the rest of the Ramzi melee
+	attack_verb_continuous = "chops"
+	attack_verb_simple = "chop"
+
+/mob/living/basic/human/ramzi/melee/atmos_tech/engi
+	name = "Ramzi Clique Life-Support Technician"
+	desc = "A deserter from the Gorlex Marauders turned pirate. They clutch a massive fire-axe in their hands, staring at you as they prepare to cleave you in two."
+	mob_spawner = /obj/effect/mob_spawn/human/corpse/ramzi/engi
+	armor_base = /obj/item/clothing/suit/ramzi
+
 /mob/living/basic/human/ramzi/melee/sledge
 	melee_knockback = 2
 	name = "Ramzi Clique Breaker"

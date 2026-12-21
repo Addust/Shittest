@@ -24,13 +24,3 @@
 	retreat_distance = 2
 	vision_range = 12
 	weapon_drop_chance = 100
-
-/mob/living/basic/human/ramzi/melee/atmos_tech
-	name = "Ramzi Clique Atmospheric Technician"
-	desc = "An imposing deserter from the Gorlex Marauders turned pirate. This one has a axe, and appears very very unhappy to see you."
-	l_hand = /obj/item/melee/axe/fire
-	weapon_drop_chance = 100
-	sharpness = SHARP_EDGED // an axe, not a knife like the rest of the Ramzi melee
-	attack_verb_continuous = "chops"
-	attack_verb_simple = "chop"
-

@@ -55,6 +55,10 @@
 	desc = "A Cybersun Biodynamics Autonomous Doctor Unit Type 485 or AutoDoc®. This ICW-era model doesn't seem to accept holophotonic crystals. It's been a decade since Biodynamics last offered service contracts on these."
 	broken = TRUE
 
+/obj/machinery/autodoc/ruin/dark
+	base_icon_state = "autodoc-dark"
+	icon_state = "autodoc-dark0"
+
 //Procedure disk. Purchased from an autodoc vendor, lists available procedures as heal flags.
 /obj/item/disk/autodoc
 	name = "generic autodoc procedure"

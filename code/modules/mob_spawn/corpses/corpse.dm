@@ -194,6 +194,21 @@
 	shoes = null
 	gloves = null
 
+/obj/effect/mob_spawn/human/corpse/ramzi/patient
+	name = "Ramzi Patient (very dead)"
+	outfit = /datum/outfit/ramzi/patient
+
+/datum/outfit/ramzi/patient
+	name = "Ramzi Clique Patient"
+	uniform = /obj/item/clothing/under/rank/medical/gown
+	head = null
+	mask = null
+	suit = null
+	back = null
+	id = null
+	shoes = null
+	gloves = null
+
 /datum/outfit/ramzi/soft/surplus
 	name = "Ramzi Clique Softsuit Surplus"
 	uniform = /obj/item/clothing/under/syndicate/ramzi
