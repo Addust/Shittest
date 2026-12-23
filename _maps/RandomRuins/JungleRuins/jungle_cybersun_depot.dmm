@@ -106,6 +106,19 @@
 /obj/structure/platform/ship_three,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/caves/north)
+"aS" = (
+/obj/structure/cable/cyan{
+	icon_state = "5-10"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "4-10"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
+"aU" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "aW" = (
 /obj/structure/platform/ship_three{
 	dir = 5
@@ -297,6 +310,12 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/bamboo,
 /area/ruin/jungle/cybersun_depot/checkpoint)
+"cN" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 1
+	},
+/turf/open/floor/plasteel/dark,
+/area/ruin/jungle/cybersun_depot/command/offices)
 "cU" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /obj/structure/cable/cyan{
@@ -308,6 +327,9 @@
 /obj/effect/turf_decal/stairs{
 	dir = 1;
 	color = "#575757"
+	},
+/obj/effect/turf_decal/road/stripes{
+	dir = 1
 	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/southern)
@@ -392,6 +414,12 @@
 /obj/machinery/light/directional/south,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/telecomms)
+"dF" = (
+/obj/effect/turf_decal/road/stripes{
+	dir = 8
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "dG" = (
 /obj/structure/table/optable,
 /obj/effect/turf_decal/spline/fancy/opaque/black{
@@ -443,6 +471,10 @@
 	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/southern)
+"ej" = (
+/obj/effect/turf_decal/corner/opaque/black/three_quarters,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "el" = (
 /obj/effect/turf_decal/stairs{
 	dir = 1;
@@ -450,6 +482,9 @@
 	},
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
+	},
+/obj/effect/turf_decal/road/stripes{
+	dir = 1
 	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/southern)
@@ -590,7 +625,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 5
 	},
-/turf/open/floor/fancy/dark/plain,
+/turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/command/offices)
 "fx" = (
 /obj/machinery/light/directional/south,
@@ -683,6 +718,12 @@
 "gn" = (
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/command/control)
+"gp" = (
+/obj/effect/turf_decal/corner/opaque/black/three_quarters{
+	dir = 1
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/armory)
 "gt" = (
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -733,6 +774,12 @@
 	},
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/caves/central)
+"he" = (
+/obj/structure/cable/cyan{
+	icon_state = "8-10"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "hg" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /obj/effect/decal/cleanable/dirt,
@@ -802,6 +849,12 @@
 /obj/effect/turf_decal/corner/opaque/syndiered{
 	dir = 6
 	},
+/obj/structure/cable/cyan{
+	icon_state = "2-8"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "1-8"
+	},
 /turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/robot_workshop)
 "ia" = (
@@ -814,6 +867,12 @@
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"in" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "iu" = (
 /obj/structure/platform/ship_three/corner,
 /turf/open/floor/plating/asteroid/dirt/jungle,
@@ -1026,6 +1085,12 @@
 	},
 /turf/open/floor/plating,
 /area/ruin/jungle/cybersun_depot/engineering)
+"ke" = (
+/obj/structure/cable/cyan{
+	icon_state = "5-10"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "kk" = (
 /obj/structure/platform/ship_three{
 	dir = 4
@@ -1042,6 +1107,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
+"kv" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/tech/grid,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "kE" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/half{
 	dir = 4
@@ -1115,6 +1186,7 @@
 /obj/machinery/door/airlock/hatch{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/supply_shed)
 "lm" = (
@@ -1159,7 +1231,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 5
 	},
-/turf/open/floor/fancy/dark/plain,
+/turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/command/offices)
 "lJ" = (
 /obj/machinery/light/street{
@@ -1434,6 +1506,10 @@
 	},
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/caves/southern)
+"oF" = (
+/obj/effect/turf_decal/road/stripes,
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "oK" = (
 /obj/effect/turf_decal/solarpanel,
 /obj/effect/turf_decal/siding/black{
@@ -1499,7 +1575,8 @@
 /area/ruin/jungle/cybersun_depot/telecomms)
 "pl" = (
 /obj/structure/table/reinforced,
-/turf/open/floor/plasteel/dark,
+/obj/effect/turf_decal/corner/opaque/black/three_quarters,
+/turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/armory)
 "pm" = (
 /obj/structure/cable/yellow{
@@ -1535,12 +1612,24 @@
 	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ruin/jungle/cybersun_depot/checkpoint)
+"pA" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/obj/effect/turf_decal/road/stripes{
+	dir = 8
+	},
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "pB" = (
 /obj/effect/turf_decal/stairs{
 	dir = 5;
 	color = "#575757"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/road/stripes{
+	dir = 4
+	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
 "pD" = (
@@ -1556,6 +1645,12 @@
 	},
 /turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
+"pI" = (
+/obj/effect/turf_decal/corner_techfloor_grid/full{
+	dir = 1
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/armory)
 "pK" = (
 /obj/item/modular_computer/laptop/preset/civilian/coalition{
 	pixel_y = 13
@@ -1584,7 +1679,7 @@
 /area/ruin/jungle/cybersun_depot/checkpoint)
 "qb" = (
 /obj/structure/cable/cyan{
-	icon_state = "4-8"
+	icon_state = "5-9"
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
@@ -1658,6 +1753,22 @@
 	},
 /turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
+"qO" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable/cyan{
+	icon_state = "2-8"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "2-4"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "1-8"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "1-4"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/central)
 "qP" = (
 /obj/machinery/door/poddoor/shutters{
 	id = "csun_depot_checkpoint_outerdoor";
@@ -1837,6 +1948,12 @@
 	},
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/exterior)
+"sv" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plasteel/dark,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "sw" = (
 /obj/machinery/button/door{
 	id = "jungle_csun_depot_eastgate";
@@ -2095,6 +2212,13 @@
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/caves/north)
+"uS" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-8"
+	},
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "uY" = (
 /obj/effect/turf_decal/solarpanel,
 /obj/effect/turf_decal/siding/black,
@@ -2109,6 +2233,12 @@
 /obj/effect/turf_decal/box/red,
 /turf/open/floor/fancy/dark/plain,
 /area/ruin/jungle/cybersun_depot/command/control)
+"vb" = (
+/obj/effect/turf_decal/corner_techfloor_grid/full{
+	dir = 8
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "vd" = (
 /obj/structure/spacevine/weak,
 /turf/open/floor/plating/asteroid/dirt/jungle,
@@ -2260,6 +2390,12 @@
 /obj/structure/flora/ausbushes/brflowers,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/exterior)
+"wA" = (
+/obj/structure/cable/cyan{
+	icon_state = "2-5"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "wF" = (
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
@@ -2287,6 +2423,11 @@
 	},
 /turf/open/floor/plating,
 /area/ruin/jungle/cybersun_depot/engineering)
+"wX" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/machinery/light/small/directional/south,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "wY" = (
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -2346,6 +2487,12 @@
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /turf/open/floor/plating,
 /area/ruin/jungle/cybersun_depot/caves/central)
+"xB" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "xG" = (
 /obj/effect/turf_decal/siding/wood/corner/maple,
 /turf/open/floor/fancy/hatch/maple,
@@ -2466,6 +2613,9 @@
 	dir = 9;
 	color = "#575757"
 	},
+/obj/effect/turf_decal/road/stripes{
+	dir = 8
+	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
 "yP" = (
@@ -2579,6 +2729,7 @@
 	dir = 2;
 	color = "#575757"
 	},
+/obj/effect/turf_decal/road/stripes,
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/southern)
 "zQ" = (
@@ -2617,6 +2768,9 @@
 	color = "#575757"
 	},
 /obj/item/ammo_casing/spent/pistol_steel,
+/obj/effect/turf_decal/road/stripes{
+	dir = 8
+	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
 "Au" = (
@@ -2672,6 +2826,9 @@
 	dir = 2;
 	color = "#575757"
 	},
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
 /turf/open/floor/plasteel/tech,
 /area/ruin/jungle/cybersun_depot/fueltanks)
 "AS" = (
@@ -2726,6 +2883,7 @@
 	id = "csun_depot_ramzi_shed";
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/supply_shed)
 "Bl" = (
@@ -2751,6 +2909,15 @@
 /obj/structure/flora/tree/tall,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/exterior)
+"Bv" = (
+/obj/effect/turf_decal/corner_techfloor_gray{
+	dir = 5
+	},
+/obj/structure/cable/cyan{
+	icon_state = "6-8"
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
 "BB" = (
 /turf/open/floor/plasteel/mono/white,
 /area/ruin/jungle/cybersun_depot/armory)
@@ -2761,7 +2928,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 9
 	},
-/turf/open/floor/fancy/dark/plain,
+/turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/command/offices)
 "BJ" = (
 /obj/effect/turf_decal/siding/wood/bamboo{
@@ -2800,6 +2967,12 @@
 /obj/item/shard,
 /turf/open/floor/plasteel/mono/dark/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior/solars)
+"Cf" = (
+/obj/machinery/power/apc/auto_name/directional/south,
+/obj/structure/cable/cyan,
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "Ci" = (
 /turf/open/floor/plating/asteroid/dirt/grass/jungle/yellow,
 /area/ruin/jungle/cybersun_depot/exterior)
@@ -2876,6 +3049,10 @@
 	},
 /turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
+"CO" = (
+/obj/effect/turf_decal/corner/opaque/black/diagonal,
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "CP" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
 	dir = 1
@@ -2927,7 +3104,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "2-4"
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/caves/southern)
 "De" = (
 /obj/item/ammo_casing/spent/slug/buck,
@@ -2985,6 +3162,9 @@
 "DC" = (
 /obj/effect/turf_decal/corner/opaque/syndiered{
 	dir = 2
+	},
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
 	},
 /turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/robot_workshop)
@@ -3074,6 +3254,16 @@
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ruin/jungle/cybersun_depot/checkpoint)
+"Fg" = (
+/obj/structure/catwalk/over/plated_catwalk/dark,
+/obj/structure/cable/cyan{
+	icon_state = "2-4"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "2-8"
+	},
+/turf/open/floor/plating,
+/area/ruin/jungle/cybersun_depot/caves/central)
 "Fi" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/half,
 /obj/effect/turf_decal/siding/black,
@@ -3144,6 +3334,7 @@
 	dir = 2;
 	color = "#575757"
 	},
+/obj/effect/turf_decal/road/stripes,
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/southern)
 "FP" = (
@@ -3206,6 +3397,9 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/road/stripes{
+	dir = 4
+	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
 "Gy" = (
@@ -3213,6 +3407,14 @@
 /obj/structure/spacevine/weak,
 /turf/open/floor/plating/asteroid/dirt/grass/jungle/yellow,
 /area/ruin/jungle/cybersun_depot/caves/north)
+"GB" = (
+/obj/item/reagent_containers/glass/chem_jug/open{
+	pixel_x = 14;
+	pixel_y = 2;
+	desc = "A large jug used for storing bulk quantities of chemicals. Provided with an anti-tamper seal which ensures that the contents are pure. You can see a label indicating whatever it once held was a potent plant-killing substance, though the label is too dirty to read."
+	},
+/turf/open/floor/concrete/pavement/jungleplanet/lit,
+/area/ruin/jungle/cybersun_depot/exterior)
 "GG" = (
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
@@ -3350,6 +3552,12 @@
 "HM" = (
 /turf/closed/mineral/random/jungle,
 /area/ruin/jungle/cybersun_depot/caves/central)
+"HO" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-10"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "HR" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /obj/structure/cable/cyan{
@@ -3516,7 +3724,10 @@
 /obj/item/stock_parts/cell/gun/cybersun,
 /obj/item/stock_parts/cell/gun/cybersun,
 /obj/item/stock_parts/cell/gun/cybersun,
-/turf/open/floor/plasteel/dark,
+/obj/effect/turf_decal/corner/opaque/black/three_quarters{
+	dir = 4
+	},
+/turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/armory)
 "JB" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
@@ -3528,7 +3739,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
 	},
-/turf/open/floor/fancy/dark/plain,
+/turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/command/offices)
 "JU" = (
 /obj/structure/cable/cyan{
@@ -3544,6 +3755,12 @@
 /obj/machinery/power/tracker,
 /turf/open/floor/plating/rust/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior/solars)
+"JZ" = (
+/obj/structure/cable/cyan{
+	icon_state = "4-9"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "Kb" = (
 /obj/effect/turf_decal/siding/wood/maple,
 /mob/living/basic/human/ramzi/ranged/officer/captain{
@@ -3564,15 +3781,20 @@
 /turf/open/floor/plating/rust/jungleplanet/lit,
 /area/ruin/jungle/cybersun_depot/exterior)
 "Kg" = (
+/obj/effect/turf_decal/corner/opaque/black/three_quarters{
+	dir = 4
+	},
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
 	},
-/turf/open/floor/fancy/dark/plain,
+/turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/command/offices)
 "Kq" = (
 /obj/effect/turf_decal/corner/opaque/syndiered{
 	dir = 4
 	},
+/obj/structure/cable/cyan,
+/obj/machinery/power/apc/auto_name/directional/south,
 /turf/open/floor/plasteel/dark,
 /area/ruin/jungle/cybersun_depot/robot_workshop)
 "Kv" = (
@@ -3754,6 +3976,9 @@
 /obj/structure/cable/cyan{
 	icon_state = "4-8"
 	},
+/obj/effect/turf_decal/road/stripes{
+	dir = 8
+	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
 "Ml" = (
@@ -3802,6 +4027,9 @@
 /obj/effect/turf_decal/stairs{
 	dir = 1;
 	color = "#575757"
+	},
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
 	},
 /turf/open/floor/plasteel/tech,
 /area/ruin/jungle/cybersun_depot/fueltanks)
@@ -4221,6 +4449,12 @@
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/open/floor/plating/asteroid/dirt/jungle,
 /area/ruin/jungle/cybersun_depot/exterior)
+"Rj" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-6"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "Rm" = (
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
@@ -4228,13 +4462,11 @@
 /turf/open/floor/fancy/hatch/bamboo,
 /area/ruin/jungle/cybersun_depot/med)
 "Rn" = (
-/obj/item/reagent_containers/glass/chem_jug/open{
-	pixel_x = -15;
-	pixel_y = 3;
-	desc = "A large jug used for storing bulk quantities of chemicals. Provided with an anti-tamper seal which ensures that the contents are pure. You can see a label indicating whatever it once held was a potent plant-killing substance, though the label is too dirty to read."
+/obj/effect/turf_decal/corner_techfloor_gray{
+	dir = 10
 	},
-/turf/open/floor/concrete/pavement/jungleplanet/lit,
-/area/ruin/jungle/cybersun_depot/exterior)
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/caves/fuel_tunnels)
 "Ro" = (
 /obj/item/clothing/head/helmet/m10/warra{
 	pixel_x = 9;
@@ -4323,6 +4555,9 @@
 	dir = 5;
 	color = "#575757"
 	},
+/obj/effect/turf_decal/road/stripes{
+	dir = 4
+	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
 "RR" = (
@@ -4352,6 +4587,12 @@
 	},
 /turf/open/floor/plasteel/mono/white,
 /area/ruin/jungle/cybersun_depot/armory)
+"Si" = (
+/obj/structure/cable/cyan{
+	icon_state = "2-8"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "Ss" = (
 /obj/structure/platform/ship_three,
 /turf/open/floor/plating/asteroid/dirt/jungle,
@@ -4693,6 +4934,12 @@
 /obj/effect/turf_decal/siding/black/corner,
 /turf/open/floor/plasteel/mono/dark,
 /area/ruin/jungle/cybersun_depot/med)
+"Vk" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-8"
+	},
+/turf/open/floor/plating/asteroid/dirt/jungle,
+/area/ruin/jungle/cybersun_depot/fueltanks)
 "Vl" = (
 /obj/structure/cable/cyan{
 	icon_state = "4-8"
@@ -4719,14 +4966,30 @@
 "VF" = (
 /turf/open/floor/engine/o2,
 /area/ruin/jungle/cybersun_depot/fueltanks)
+"VJ" = (
+/obj/effect/turf_decal/corner/opaque/black/three_quarters{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 1
+	},
+/turf/open/floor/plating/rust,
+/area/ruin/jungle/cybersun_depot/command/offices)
 "VQ" = (
 /turf/open/floor/fancy/dark/plain,
 /area/ruin/jungle/cybersun_depot/canteen)
 "VR" = (
-/turf/open/floor/plating/asteroid/dirt/jungle,
-/area/ruin/jungle/cybersun_depot/supply_shed)
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
+/obj/effect/turf_decal/road/stripes,
+/turf/open/floor/concrete/pavement,
+/area/ruin/jungle/cybersun_depot/caves/southern)
 "VS" = (
-/turf/open/floor/plasteel/dark,
+/obj/effect/turf_decal/corner/opaque/black/three_quarters{
+	dir = 1
+	},
+/turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/robot_workshop)
 "VX" = (
 /obj/effect/turf_decal/solarpanel,
@@ -4755,6 +5018,9 @@
 /turf/open/floor/plating/asteroid/dirt/grass/jungle,
 /area/ruin/jungle/cybersun_depot/exterior)
 "Wi" = (
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
 /turf/open/floor/plasteel/tech,
 /area/ruin/jungle/cybersun_depot/telecomms)
 "Wj" = (
@@ -4972,7 +5238,8 @@
 /obj/effect/turf_decal/corner/opaque/syndiered{
 	dir = 5
 	},
-/turf/open/floor/plasteel/dark,
+/obj/effect/turf_decal/corner/opaque/black,
+/turf/open/floor/plating/rust,
 /area/ruin/jungle/cybersun_depot/robot_workshop)
 "Ze" = (
 /obj/structure/platform/ship_three{
@@ -5019,6 +5286,15 @@
 	},
 /turf/open/floor/concrete/pavement,
 /area/ruin/jungle/cybersun_depot/caves/north)
+"ZR" = (
+/obj/effect/turf_decal/corner/opaque/syndiered{
+	dir = 6
+	},
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
+	},
+/turf/open/floor/plasteel/dark,
+/area/ruin/jungle/cybersun_depot/robot_workshop)
 "ZS" = (
 /obj/structure/platform/ship_three{
 	dir = 5
@@ -5668,8 +5944,8 @@ LF
 LF
 SE
 SE
-LF
-LF
+Tb
+Tb
 SE
 SE
 yP
@@ -5744,14 +6020,14 @@ yP
 yP
 yP
 yP
-LF
-VR
+Tb
+KS
 KG
 rj
 Ou
 TI
-EX
-EX
+rj
+rj
 EX
 SE
 yP
@@ -5826,13 +6102,13 @@ yP
 yP
 yP
 yP
-VR
+KS
 KS
 MA
 MA
 IL
 BS
-nW
+MA
 Bf
 rj
 SE
@@ -5908,7 +6184,7 @@ yP
 yP
 yP
 yP
-VR
+KS
 KG
 MA
 MA
@@ -6411,7 +6687,7 @@ vA
 vA
 Uw
 Uw
-Uw
+oF
 ys
 BN
 hM
@@ -6493,7 +6769,7 @@ EE
 du
 MK
 MK
-MK
+VR
 nK
 Du
 kT
@@ -6575,7 +6851,7 @@ Uw
 Uw
 Uw
 Uw
-Uw
+oF
 ys
 vw
 xq
@@ -6957,7 +7233,7 @@ HM
 HM
 YT
 qu
-wl
+xh
 nt
 vF
 jL
@@ -6994,7 +7270,7 @@ ly
 Ri
 Ci
 qs
-qs
+GB
 BO
 Ci
 qs
@@ -7039,7 +7315,7 @@ HM
 HM
 YT
 qu
-wl
+xh
 nt
 aW
 jL
@@ -7054,10 +7330,10 @@ xP
 Xw
 Xw
 Uw
-JU
+uS
 Uw
-IA
-yP
+wX
+bt
 yP
 yP
 yP
@@ -7076,7 +7352,7 @@ AO
 BN
 tf
 Ji
-Rn
+qs
 Ci
 Ci
 qs
@@ -7121,7 +7397,7 @@ HM
 HM
 YT
 qu
-wl
+xh
 Ih
 xa
 xP
@@ -7136,10 +7412,10 @@ xP
 yP
 Xw
 Uw
-JU
-Uw
-IA
-yP
+CZ
+MK
+Cf
+bt
 yP
 yP
 yP
@@ -7203,7 +7479,7 @@ HM
 WK
 lz
 qu
-wl
+Fg
 wl
 wl
 Os
@@ -7218,10 +7494,10 @@ xP
 yP
 Xw
 Uw
-JU
+wM
 Uw
-IA
-yP
+aU
+bt
 yP
 yP
 yP
@@ -7285,7 +7561,7 @@ HM
 Yq
 YT
 qu
-wl
+xh
 pn
 nE
 xP
@@ -7367,7 +7643,7 @@ HM
 Gb
 YT
 qu
-wl
+xh
 nt
 nu
 jL
@@ -7449,7 +7725,7 @@ HM
 Yq
 jS
 qu
-wl
+xh
 nt
 sV
 xP
@@ -7531,7 +7807,7 @@ HM
 RA
 jS
 qu
-wl
+xh
 nt
 sV
 RA
@@ -7613,7 +7889,7 @@ QE
 QE
 gX
 qu
-wl
+xh
 nt
 ZS
 PX
@@ -7695,7 +7971,7 @@ Cq
 Cq
 Cq
 Ds
-wl
+xh
 Ih
 Cq
 Cq
@@ -7777,7 +8053,7 @@ wl
 wl
 wl
 wl
-wl
+qO
 xA
 xA
 xA
@@ -8439,7 +8715,7 @@ gP
 gP
 HB
 Or
-Or
+gp
 uA
 eP
 HB
@@ -8520,7 +8796,7 @@ Fx
 SG
 mR
 HB
-Wj
+pI
 Wj
 HB
 HB
@@ -8764,7 +9040,7 @@ Xf
 Xf
 Xf
 Xf
-Kg
+cN
 yW
 aP
 ro
@@ -8928,7 +9204,7 @@ Xf
 yW
 Xf
 Xf
-Kg
+VJ
 yW
 aP
 CE
@@ -9199,7 +9475,7 @@ Uw
 Uw
 Uw
 Uw
-Uw
+oF
 ap
 vw
 sL
@@ -9281,7 +9557,7 @@ du
 wR
 MK
 MK
-MK
+VR
 sI
 Du
 Lx
@@ -9363,7 +9639,7 @@ Uw
 Uw
 Uw
 Uw
-Uw
+oF
 ap
 vw
 wp
@@ -9439,9 +9715,9 @@ Xw
 Xw
 Xw
 Xw
-Uw
-Uw
-Uw
+dF
+pA
+dF
 IA
 IA
 Xw
@@ -9522,8 +9798,8 @@ yt
 yt
 yt
 lf
-lf
-lf
+in
+vb
 yt
 yt
 yP
@@ -9603,8 +9879,8 @@ Wo
 Wo
 yt
 pK
-VS
-VS
+CO
+sv
 VS
 fE
 yt
@@ -9686,8 +9962,8 @@ sE
 yt
 eF
 Gc
-VS
-VS
+sv
+ej
 CU
 yt
 yP
@@ -9761,15 +10037,15 @@ nB
 zl
 nB
 nB
-lf
-Wo
-Wo
-Wo
-lf
+kv
+xB
+xB
+xB
+kv
 DC
+ZR
 hZ
-hZ
-hZ
+ZR
 Kq
 yt
 yP
@@ -9836,8 +10112,8 @@ aP
 aP
 aP
 QR
-CE
-QR
+Bv
+Rn
 Rr
 aP
 aP
@@ -9918,8 +10194,8 @@ aP
 aP
 ro
 ro
-qb
 Hh
+qb
 ro
 ro
 aP
@@ -10000,7 +10276,7 @@ YL
 YL
 YL
 hv
-TN
+ke
 TN
 hv
 YL
@@ -10081,9 +10357,9 @@ zj
 YL
 TN
 TN
-TN
-TN
-TN
+aS
+wA
+Rj
 TN
 TN
 YL
@@ -10162,11 +10438,11 @@ Tm
 IR
 NK
 tE
+HO
+he
 TN
 TN
-TN
-TN
-TN
+JZ
 NX
 Xx
 pk
@@ -10244,11 +10520,11 @@ eN
 gt
 ni
 AR
+Vk
 TN
 TN
 TN
-TN
-TN
+Si
 MJ
 Wi
 rG
